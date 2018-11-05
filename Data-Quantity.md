@@ -1,7 +1,7 @@
 Notes:
 * Gzip flags an error when the file is incomplete (i.e. EOF not found)
 
-Command:
+Command (Illumina Paired End):
 ```
 #!/usr/bin/env bash
 CPUS="${SLURM_NPROCS:-1}"
