@@ -1,4 +1,4 @@
-# Tools used by NBIS
+# Tools used by NBIS.
 
 ## Read QC:
 * [[FastQC]]:
