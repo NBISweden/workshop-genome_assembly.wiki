@@ -1,4 +1,4 @@
-## Kraken: Taxonomic classification of sequences
+## Kraken: Taxonomic classification of sequences
 Notes:
 * Users will need 175 GB of RAM for full database
 * Dependencies: Kraken, Krona
@@ -31,7 +31,7 @@ FASTQ="${FILES[$JOB]}"
 apply_krakenrp "$FASTQ" "${FASTQ/_R1./_R2.}"
 ```
 
-## Kraken: Taxonomic classification of sequences
+## Kraken: Taxonomic classification of sequences
 Notes:
 * Users will need 175 GB of RAM for full database
 * Dependencies: Kraken, Krona
