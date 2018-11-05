@@ -8,8 +8,6 @@
 
 [[File Formats]]: Information on common file formats used in de novo assembly.
 
-## Tool Database
+## Databases
 
-* [[FastQC]]: Read QC.
-* [[Kmer Analysis Toolkit]]: Illumina, Read QC, Assembly QC.
-* [[Kraken]]: Read QC.
+* [[Tools]]: Tools commonly used by us, including scripts and notes.
