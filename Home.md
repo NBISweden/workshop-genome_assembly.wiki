@@ -8,6 +8,6 @@
 
 [[ File Formats |:Category:File Format]]: Information on common file formats used in de novo assembly.
 
-## Tool Database 
+## Databases 
 
 * [[Tool Database |:Category:Tool]]: A list of tools commonly used by us, with example usage and notes.
