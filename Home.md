@@ -2,12 +2,14 @@
 
 ## Designing a de novo assembly project
 
-[[ Sequencing Technologies |:Category:Sequencing Technology]]: Information on the current technologies used in de novo assembly projects.
+[[Sequencing Technologies]]: Information on the current technologies used in de novo assembly projects.
 
 ## Working with de novo assembly projects
 
-[[ File Formats |:Category:File Format]]: Information on common file formats used in de novo assembly.
+[[File Formats]]: Information on common file formats used in de novo assembly.
 
-## Databases 
+## Tool Database
 
-* [[Tool Database |:Category:Tool]]: A list of tools commonly used by us, with example usage and notes.
+* [[FastQC]]: Read QC.
+* [[Kmer Analysis Toolkit]]: Illumina, Read QC, Assembly QC.
+* [[Kraken]]: Read QC.
