@@ -1,0 +1,33 @@
+# Tools used by NBIS.
+
+## Read QC:
+* [[FastQC]]:
+* [[Kmer Analysis Toolkit]]:
+* [[Kraken]]:
+* [[FastQ Screen]]:
+
+## Filtering:
+* [[Subsampling]]:
+* [[Reference Filtering]]:
+* [[Normalisation]]:
+
+## Assemblers:
+* [[Spades]]:
+* [[Canu]]:
+* [[Miniasm]]:
+
+## Consensus, and Polishing:
+* [[Racon]]:
+* [[Pilon]]:
+* [[Arrow]]:
+* [[Quiver]]:
+
+## Assembly QC:
+* [[Quast]]:
+* [[Kmer Analysis Toolkit]]:
+* [[Kraken]]:
+* [[FRCBam]]:
+* [[TigMint]]:
+* [[Busco]]:
+* [[Bandage]]:
+* [[HBAR-DTK]]:
