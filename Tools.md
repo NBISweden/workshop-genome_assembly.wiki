@@ -16,7 +16,7 @@
 * [[Canu]]:
 * [[Miniasm]]:
 
-## Consensus, and Polishing:
+## Consensus, and Polishing:
 * [[Racon]]:
 * [[Pilon]]:
 * [[Arrow]]:
