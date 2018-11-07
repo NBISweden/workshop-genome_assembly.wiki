@@ -48,4 +48,17 @@ The Pacific Biosciences platform (PacBio) is a single molecule sequencing platfo
 
 ## Oxford Nanopore
 
+#### Description:
+
+Oxford Nanopore Technologies (ONT) is another single molecule sequencing technology, that is quickly rising in popularity. 
+DNA is mixed with processive enzymes, that upon approaching a nanopore, feed single strands through the nanopore apertures. An electrical current is passed through each nanopore and the disruption measured as each base is fed through. These electrical signals are then translated into nucleotide sequences. 
+
+#### Diagram of the data:
+
+![Oxford Nanopore Sequencing](https://media.nature.com/lw685/nature-assets/nature/journal/v550/n7675/images/550285a-i2.jpg)
+
+#### Video of the sequencing process:
+
+[![ONT Single Molecule sequencing](http://img.youtube.com/vi/GUb1TZvMWsw/0.jpg)](http://www.youtube.com/watch?v=GUb1TZvMWsw)
+
 ## 10X Genomics
