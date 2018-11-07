@@ -34,6 +34,17 @@ A primary difference between Mate pair and Paired end data, besides the insert s
 
 ## Pacific Biosciences
 
+#### Description:
+
+The Pacific Biosciences platform (PacBio) is a single molecule sequencing platform, meaning the DNA is not amplified. Long fragments of double-stranded DNA are ligated to hairpin adapters at both ends of the DNA molecule. This construct is then loaded into a zero-mode wave guide on a SMRT chip, where the molecule is denatured and sequenced. A polymerase attaches itself to the single stranded DNA circle, and light signals are captured at each base incorporation in the zero-mode wave guide, which are then translated into nucleotides. These sequences are known as polymerase reads, and potentially contain multiple copies of the DNA molecule in both the forward and reverse directions, and the hairpin adapter sequence. After processing the polymerase reads to remove adapter sequence, subreads are left. If these subreads are processed further, the result are Circular consensus reads (CCS), alternatively known as Reads of Insert (RoI). 
+
+#### Diagram of the data:
+
+![A diagram of Pacific Biosciences data](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/3Part_Reads_Def.png)
+
+#### Video of the sequencing process:
+
+
 ## Oxford Nanopore
 
 ## 10X Genomics
