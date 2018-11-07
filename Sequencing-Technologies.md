@@ -28,7 +28,7 @@ To produce Mate pair libraries, size selected long DNA fragments are labelled wi
 
 ![The difference between Paired end and Mate pair data](https://galaxyproject.org/tutorials/ngs/pe_mp.png)
 
-A primary difference between Mate pair and Paired end data, besides the insert size, is the orientation of the reads. This depends on the library preparation kit used to make the library.
+A primary difference between Mate pair and Paired end data, besides the insert size, is the orientation of the reads. This depends on the library preparation kit used to make the library. In the figure below, mate pairs are prepared using different kits in B and C, changing the orientation of the reads in the resulting data.
 
 ![The difference in orientation between Paired end and Mate pair reads](https://media.springernature.com/original/springer-static/image/chp%3A10.1007%2F978-1-4939-7216-6_3/MediaObjects/394542_1_En_3_Fig1_HTML.gif)
 
