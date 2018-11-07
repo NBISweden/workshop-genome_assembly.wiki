@@ -18,6 +18,8 @@ Illumina data is created by taking DNA and shearing it down to an approximate si
 
 ![Sequencing by Synthesis video](https://youtu.be/fCd6B5HRaZ8)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/fCd6B5HRaZ8" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ### Mate pair Library
 
 
