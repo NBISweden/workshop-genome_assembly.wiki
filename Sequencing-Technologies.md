@@ -16,6 +16,8 @@ Illumina data is created by taking DNA and shearing it down to an approximate si
 
 #### Video of the sequencing process:
 
+![Sequencing by Synthesis video](https://youtu.be/fCd6B5HRaZ8)
+
 ### Mate pair Library
 
 
