@@ -12,6 +12,8 @@ Illumina data is created by taking DNA and shearing it down to an approximate si
 
 Diagram of the data:
 
+![Illumina Paired End Data description](https://www.frontiersin.org/files/Articles/77572/fgene-05-00005-HTML/image_m/fgene-05-00005-g001.jpg)
+
 Video of the sequencing process:
 
 ### Mate pair Library
