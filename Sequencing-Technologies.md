@@ -62,3 +62,15 @@ DNA is mixed with processive enzymes, that upon approaching a nanopore, feed sin
 [![ONT Single Molecule sequencing](http://img.youtube.com/vi/GUb1TZvMWsw/0.jpg)](http://www.youtube.com/watch?v=GUb1TZvMWsw)
 
 ## 10X Genomics
+
+#### Description:
+
+10X Genomics genome sequencing takes advantage of both long reads and short read sequencing.
+Molecules from high molecular weight genomic DNA are partitioned into GEMs using the Chromium Controller device. GEMs are gel-emlusion droplets that each contain approximately 10 HMW gDNA molecules mixed with barcoded primers and incubation enzymes. GEMs undergo isothermal incubation which generates 10X barcoded amplicons, such that every fragment from the same GEM has a common 10X barcode. These amplicons are then suitable for Paired End sequencing using the Illumina platform. Although there are approximately 10 molecules per GEM, it's highly unlikely that two molecules from the same locus from opposing haplotypes will have the same 10X barcode. 
+
+#### Diagram of the data:
+
+#### Video of the sequencing process:
+
+[![10X Genomics genome sequencing](http://img.youtube.com/vi/aUyFzwRFWJQ/0.jpg)](http://www.youtube.com/watch?v=aUyFzwRFWJQ)
+
