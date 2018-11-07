@@ -1,0 +1,47 @@
+# Bandage: Assembly graph assessment
+Notes:
+* View the graph to get an idea of the assembly.
+* Can be used to filter the assembly.
+
+Command:
+```
+#!/usr/bin/env bash
+PATH="$PATH:/sw/apps/bioinfo/Bandage/0.8.0/milou"
+CPUS="${SLURM_NPROCS:-1}"
+JOB=$SLURM_ARRAY_TASK_ID
+
+GFA_DIR=/path/to/gfa
+FILES=( $GFA_DIR/*assembly_graph_with_scaffolds.gfa )
+
+GFA="${FILES[$JOB]}"
+Bandage image $GFA ${GFA/.gfa/.png}
+```
+
+Command:
+```
+# Makes Label files for csvs
+#!/usr/bin/env bash
+PATH="$PATH:/sw/apps/bioinfo/Bandage/0.8.0/milou"
+CPUS="${SLURM_NPROCS:-1}"
+JOB=$SLURM_ARRAY_TASK_ID
+
+GFA_DIR=/path/to/gfa
+BLAST_DIR=/path/to/blast_results
+FILES=( $GFA_DIR/*assembly_graph_with_scaffolds.gfa )
+
+make_gfa_csv () {
+	ASSEMBLY_GRAPH=$1
+	BLAST_RESULTS=$2
+	PREFIX=$(basename "$ASSEMBLY_GRAPH" .gfa)
+	echo "Node,Contig Name,Species,Domain,Colour" > "${PREFIX}.blast_labels.csv"
+	join -t "	" -o 1.2,1.1,2.2,2.3 \
+		<( grep "^P" "$ASSEMBLY_GRAPH" | cut -f2,3 | sed 's/_[0-9]\t/\t/' | sort -k1,1 ) \
+		<( cut -f1,15,16 $BLAST_RESULTS | sort -t"_" -k2n | uniq | sed 's/_pilon//' | sort -k1,1 ) | tr "\t" "," \
+		| awk '{ if(/virus/) print $0",2F6D80"; else if (/Eukaryota/) print $0",2A66B1"; else if (/phiX/) print $0",E9815C"; else print $0",57AB57" }' >> "${PREFIX}.blast_labels.csv"
+}
+
+GFA="${FILES[$JOB]}"
+BLAST_FILE="$BLAST_DIR/$(basename $(dirname $GFA)) -spades_assembly)-polished_spades_assembly_blast_alignment.tsv"
+make_gfa_csv $GFA $BLAST_FILE
+
+```
