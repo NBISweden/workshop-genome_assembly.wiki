@@ -32,3 +32,5 @@
 * [[Busco]]:
 * [[Bandage]]:
 * [[HBAR-DTK]]:
+* [[Blobtools]]:
+* [[Blast]]:
