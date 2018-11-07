@@ -16,6 +16,7 @@
 * [[Spades]]:
 * [[Canu]]:
 * [[Miniasm]]:
+* [[MaSuRCA]]:
 
 ## Consensus, and Polishing:
 * [[Racon]]:
