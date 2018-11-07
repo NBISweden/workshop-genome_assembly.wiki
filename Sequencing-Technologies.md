@@ -36,7 +36,7 @@ A primary difference between Mate pair and Paired end data, besides the insert s
 
 #### Description:
 
-The Pacific Biosciences platform (PacBio) is a single molecule sequencing platform, meaning the DNA is not amplified. Long fragments of double-stranded DNA are ligated to hairpin adapters at both ends of the DNA molecule. This construct is then loaded into a zero-mode wave guide on a SMRT chip, where the molecule is denatured and sequenced. A polymerase attaches itself to the single stranded DNA circle, and light signals are captured at each base incorporation in the zero-mode wave guide, which are then translated into nucleotides. These sequences are known as polymerase reads, and potentially contain multiple copies of the DNA molecule in both the forward and reverse directions, and the hairpin adapter sequence. After processing the polymerase reads to remove adapter sequence, subreads are left. If these subreads are processed further, the result are Circular consensus reads (CCS), alternatively known as Reads of Insert (RoI). 
+The Pacific Biosciences platform (PacBio) is a single molecule sequencing platform, meaning the DNA is not amplified. Long fragments of double-stranded DNA are ligated to hairpin adapters at both ends of the DNA molecule. This construct is then loaded into a zero-mode waveguide on a SMRT chip, where the molecule is denatured and sequenced. A polymerase attaches itself to the single stranded DNA circle, and light signals are captured at each phospholinked nucleotide incorporation in the zero-mode waveguide. The sequences of light signals are then translated into nucleotides. These sequences are known as polymerase reads, and potentially contain multiple copies of the DNA molecule in both the forward and reverse directions, and the hairpin adapter sequence. After processing the polymerase reads to remove adapter sequence, subreads are left. If these subreads are processed further, the result are Circular consensus reads (CCS), alternatively known as Reads of Insert (RoI). De novo assemblies typically use PacBio subread data as input.
 
 #### Diagram of the data:
 
@@ -44,6 +44,7 @@ The Pacific Biosciences platform (PacBio) is a single molecule sequencing platfo
 
 #### Video of the sequencing process:
 
+[![PacBio Single Molecule sequencing](http://img.youtube.com/vi/WMZmG00uhwU/0.jpg)](http://www.youtube.com/watch?v=WMZmG00uhwU)
 
 ## Oxford Nanopore
 
