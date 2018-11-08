@@ -1,4 +1,4 @@
-[HOME]
-[Sequencing Technologies]
-[File Formats]
-[Tools]
+[[HOME]]
+[[Sequencing Technologies]]
+[[File Formats]]
+[[Tools]]
