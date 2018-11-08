@@ -93,8 +93,10 @@ Within cells, DNA is cross-linked to physically close DNA. The DNA is then fragm
 ### Video of the sequencing process:
 
 Phase Genomics:
+
 [![Phase Genomics ProxyMeta Hi-C genome sequencing](http://img.youtube.com/vi/Ba8O6rSoU8A/0.jpg)](http://www.youtube.com/watch?v=Ba8O6rSoU8A)
 
 Dovetail Genomics:
+
 [![Dovetail Genomics Chicago and Hi-C genome sequencing](http://img.youtube.com/vi/tTjmRtgnNng/0.jpg)](http://www.youtube.com/watch?v=tTjmRtgnNng)
 
