@@ -1,6 +1,7 @@
 # Tools used by NBIS.
 
 ## Read QC:
+* [[Fastq Validation]]:
 * [[Data Quantity]]:
 * [[FastQC]]:
 * [[Kmer Analysis Toolkit]]:
