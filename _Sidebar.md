@@ -1,7 +1,5 @@
 [[HOME]]
 
-[[Sequencing Technologies]]
-
-[[File Formats]]
-
-[[Tools]]
+* [[Sequencing Technologies]]
+* [[File Formats]]
+* [[Tools]]
