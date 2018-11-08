@@ -84,7 +84,11 @@ There are many flavours of Hi-C available for scaffolding.
 
 ### Description:
 
+Within cells, DNA is cross-linked to physically close DNA. The DNA is then fragmented using endonucleases, and the fragmented loci are biotinylated and ligated in a step called proximity ligation. Biotinylated loci are then purified and sequenced using a paired end sequencing platform, such as Illumina.
+
 ### Diagram of the data: 
+
+![Hi-C Sequencing](https://user-images.githubusercontent.com/15652539/48187906-b2140700-e33c-11e8-8e59-c9ded088212a.png)
 
 ### Video of the sequencing process:
 
