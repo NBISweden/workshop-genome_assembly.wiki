@@ -74,7 +74,7 @@ Molecules from high molecular weight genomic DNA are partitioned into GEMs using
 
 The amplicons are sequenced on the Illumina platform, where the first 16bp of read 1 contain the 10X barcode.
 
-![10X Genomics Sequencing](file://10x_barcode.png)
+![10X Genomics Sequencing](https://user-images.githubusercontent.com/15652539/48187176-9871c000-e33a-11e8-8c7b-b52f3e4bcf45.png)
 
 #### Video of the sequencing process:
 
