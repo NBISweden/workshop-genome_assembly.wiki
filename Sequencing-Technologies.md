@@ -80,7 +80,7 @@ The amplicons are sequenced on the Illumina platform, where the first 16bp of re
 
 # Hi-C
 
-There are many flavours of Hi-C available for scaffolding. 
+There are many flavours of Hi-C available for scaffolding, such as from Phase Genomics, or Dovetail Genomics. 
 
 ### Description:
 
