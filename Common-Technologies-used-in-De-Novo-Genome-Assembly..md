@@ -78,3 +78,14 @@ The amplicons are sequenced on the Illumina platform, where the first 16bp of re
 
 [![10X Genomics genome sequencing](http://img.youtube.com/vi/aUyFzwRFWJQ/0.jpg)](http://www.youtube.com/watch?v=aUyFzwRFWJQ)
 
+# Hi-C
+
+There are many flavours of Hi-C available for scaffolding. 
+
+### Description:
+
+### Diagram of the data: 
+
+### Video of the sequencing process:
+
+[![Phase Genomics ProxyMeta Hi-C genome sequencing](http://img.youtube.com/vi/Ba8O6rSoU8A/0.jpg)](http://www.youtube.com/watch?v=Ba8O6rSoU8A)
