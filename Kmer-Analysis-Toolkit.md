@@ -216,7 +216,7 @@ apply_katcomp () {
 	READ2="$3" 		# The second read pair is the third parameter to this function
 	PREFIX=$( basename "${ASSEMBLY}" .fasta)
 	TMP_FASTQ=$(mktemp -u --suffix ".fastq")
-	mkfifo ${PREFIX}_reads.fastq && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &		# Make a named pipe and combine reads
+	mkfifo "${TMP_FASTQ}" && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &		# Make a named pipe and combine reads
 	sleep 5																				# Give a little time for the pipe to be made
 	kat comp -H 800000000 -t "$CPUS" -o "${PREFIX}_vs_reads.cmp" "${TMP_FASTQ}" "$ASSEMBLY" 	# Compare Reads to Assembly
 	rm "${TMP_FASTQ}"
@@ -249,7 +249,7 @@ apply_katcold () {
 	READ2="$3" 		# The second read pair is the third parameter to this function
 	PREFIX=$( basename "${ASSEMBLY}" .fasta)
 	TMP_FASTQ=$(mktemp -u --suffix ".fastq")
-	mkfifo ${PREFIX}_reads.fastq && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &		# Make a named pipe and combine reads
+	mkfifo "${TMP_FASTQ}" && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &		# Make a named pipe and combine reads
 	sleep 5												# Give a little time for the pipe to be made
 	kat cold -H 8000000000 -t "$CPUS" -o "${PREFIX}_vs_reads.cold" "$ASSEMBLY" "${TMP_FASTQ}" 	# Compare Reads to Assembly
 	rm "${TMP_FASTQ}"
