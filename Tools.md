@@ -9,6 +9,7 @@
 * [[FastQ Screen]]:
 
 ## Filtering:
+* [[Format Conversion]]:
 * [[Subsampling]]:
 * [[Reference Filtering]]:
 * [[Normalisation]]:
