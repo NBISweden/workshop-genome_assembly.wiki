@@ -12,19 +12,30 @@ ONT Nanopore | [[https://s3-eu-west-1.amazonaws.com/ont-research/medaka_walkthro
  
 ## Illumina 
 
-Ecoli K12 substrain MG1655 | [[https://www.ebi.ac.uk/ena/data/view/ERX008638]] | 
+Description | Location
+:--- | :--- 
+Ecoli K12 substrain MG1655 | [[https://www.ebi.ac.uk/ena/data/view/ERX008638]]
 
 ## PacBio
 
+Description | Location
+:--- | :--- 
 Ecoli K12 substrain MG1655 | [[https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly]] 
 
-## Nanopore (Oxford Nanopore Technologies - ONT)
+## Nanopore (Oxford Nanopore Technologies - ONT)
 
+Description | Location
+:--- | :--- 
 Ecoli K12 substrain MG1655 | [[https://s3-eu-west-1.amazonaws.com/ont-research/medaka_walkthrough.tar.gz]] 
 
 ## 10X Genomics
 
+Description | Location
+:--- | :--- 
 Tiny test data | [[http://cf.10xgenomics.com/supp/assembly/tiny-bcl-2.0.0.tar.gz]]
 Many species | [[https://support.10xgenomics.com/de-novo-assembly/datasets]]
 
 ## Hi-C
+
+Description | Location
+:--- | :--- 
