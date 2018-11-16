@@ -7,7 +7,7 @@
 Platform | Location | Description
 :--- | :--- | :---
 Illumina |  | 
-PacBio | [https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly | PacBio DevNet ] |
+PacBio | [[https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly | PacBio DevNet ]] |
 ONT Nanopore |  |
  
 
