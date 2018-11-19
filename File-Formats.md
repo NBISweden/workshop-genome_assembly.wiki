@@ -154,3 +154,19 @@ Each record in a GFA file is one line long, and starts with a one-letter charact
 | L 12 - 13 + 5M | Link |
 | L 11 + 13 + 3M | Link |
 | P 14 11+,12-,13+ 4M,5M | Path |
+
+A header line (starts with H) encodes metadata as TAG:TYPE:VALUE data descriptors.
+
+A segment line (starts with S) contains a unique numeric ID for the segment and is followed by the sequence.
+
+A link line (starts with L) contains the ID's of the segments that are linked together, and the strand. The 5th column is an optional CIGAR string describing the alignment in the link.
+
+A path line (starts with P) contains another unique ID, and how segments should be tiled to make the sequence, optionally describing the alignment as a CIGAR string as well. 
+
+For example, the path above is as follows
+```
+11   ACCTT
+12    CCTTGA
+13     CTTGATT
+14   ACCTTGATT
+```
