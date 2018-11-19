@@ -146,14 +146,14 @@ Each record in a GFA file is one line long, and starts with a one-letter charact
 
 | Record | Type |
 | :--- | :--- |
-| H VN:Z:1.0 | Header |
-| S 11 ACCTT | Segment | 
-| S 12 TCAAGG | Segment |
-| S 13 CTTGATT | Segment |
-| L 11 + 12 - 4M | Link |
-| L 12 - 13 + 5M | Link |
-| L 11 + 13 + 3M | Link |
-| P 14 11+,12-,13+ 4M,5M | Path |
+| `H VN:Z:1.0` | Header |
+| `S 11 ACCTT` | Segment | 
+| `S 12 TCAAGG` | Segment |
+| `S 13 CTTGATT` | Segment |
+| `L 11 + 12 - 4M` | Link |
+| `L 12 - 13 + 5M` | Link |
+| `L 11 + 13 + 3M` | Link |
+| `P 14 11+,12-,13+ 4M,5M` | Path |
 
 A header line (starts with H) encodes metadata as TAG:TYPE:VALUE data descriptors.
 
