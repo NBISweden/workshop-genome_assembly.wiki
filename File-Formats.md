@@ -170,3 +170,8 @@ For example, the path above is as follows
 13     CTTGATT
 14   ACCTTGATT
 ```
+
+Possible problems:
+* GFA segments are not 1-to-1 with Fasta sequences (Path entries should be 1-to-1 with Fasta in this case, but then path sequences need to be inferred).
+* Segment sequence is `*` instead of nucleotides (There should be a corresponding fasta where segments are 1-to-1 with sequences in the fasta)
+* Graph visualization of the link relationships can be misleading when paths correspond 1-to-1 with the fasta, rather than the segments. 
