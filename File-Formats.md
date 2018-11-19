@@ -54,6 +54,9 @@ Possible problems:
 
 ## SAM/BAM
 
+SAM and it's binary encoded brother BAM is the sequence alignment format. It's most often used used to store alignment
+information, but more recently also sequence data with metadata other than quality scores, without any alignment information. 
+
 ```
 @HD VN:1.0  SO:coordinate
 @SQ SN:1    LN:249250621    AS:NCBI37   UR:file:/data/local/ref/GATK/human_g1k_v37.fasta M5:1b22b98cdeb4a9304cb5d48026a85128
@@ -62,11 +65,59 @@ Possible problems:
 @RG ID:UM0098:1 PL:ILLUMINA PU:HWUSI-EAS1707-615LHAAXX-L001 LB:80   DT:2010-05-05T20:00:00-0400 SM:SD37743  CN:UMCORE
 @RG ID:UM0098:2 PL:ILLUMINA PU:HWUSI-EAS1707-615LHAAXX-L002 LB:80   DT:2010-05-05T20:00:00-0400 SM:SD37743  CN:UMCORE
 @PG ID:bwa  VN:0.5.4
-1:497:R:-272+13M17D24M  113 1   497 37  37M 15  100338662   0  CGGGTCTGACCTGAGGAGAACTGTGCTCCGCCTTCAG  0;==-==9;>>>>>=>>>>>>>>>>>=>>>>>>>>>>   XT:A:U   NM:i:0  SM:i:37 AM:i:0  X0:i:1  X1:i:0  XM:i:0  XO:i:0  XG:i:0  MD:Z:37 19:20389:F:275+18M2D19M 99  1   17644   0   37M =   17919   314  TATGACTGCTAATAATACCTACACATGTTAGAACCAT   >>>>>>>>>>>>>>>>>>>><<>>><<>>4::>>:<9 RG:Z:UM0098:1   XT:A:R  NM:i:0  SM:i:0  AM:i:0  X0:i:4  X1:i:0  XM:i:0  XO:i:0  XG:i:0
-MD:Z:37
+1:497:R:-272+13M17D24M  113 1   497 37  37M 15  100338662   0  CGGGTCTGACCTGAGGAGAACTGTGCTCCGCCTTCAG  0;==-==9;>>>>>=>>>>>>>>>>>=>>>>>>>>>>   XT:A:U   NM:i:0  SM:i:37 AM:i:0  X0:i:1  X1:i:0  XM:i:0  XO:i:0  XG:i:0  MD:Z:37 
+19:20389:F:275+18M2D19M 99  1   17644   0   37M =   17919   314  TATGACTGCTAATAATACCTACACATGTTAGAACCAT   >>>>>>>>>>>>>>>>>>>><<>>><<>>4::>>:<9 RG:Z:UM0098:1   XT:A:R  NM:i:0  SM:i:0  AM:i:0  X0:i:4  X1:i:0  XM:i:0  XO:i:0  XG:i:0   MD:Z:37
 19:20389:F:275+18M2D19M 147 1   17919   0   18M2D19M    =   17644   -314   GTAGTACCAACTGTAAGTCCTTATCTTCATACTTTGT   ;44999;499<8<8<<<8<<><<<<><7<;<<<>><<   XT:A:R    NM:i:2  SM:i:0  AM:i:0  X0:i:4  X1:i:0  XM:i:0  XO:i:1  XG:i:2  MD:Z:18^CA19
 9:21597+10M2I25M:R:-209 83  1   21678   0   8M2I27M =   21469   -244    CACCACATCACATATACCAAGCCTGGCTGTGTCTTCT   <;9<<5><<<<><<<>><<><>><9>><>>>9>>><>   XT:A:R    NM:i:2  SM:i:0  AM:i:0  X0:i:5  X1:i:0  XM:i:0  XO:i:1  XG:i:2  MD:Z:35
 ```
+
+There are two parts to a SAM file. The first is the header section, that contains metadata records. Each
+record starts with the `@` symbol, followed by a two-letter code for the information that will follow. The information
+that follows are tab separated tuples that hold extra data. The second part of a SAM file are the alignment records. 
+These are also tab separated values that follow the following format:
+
+Column | Description
+:--- | :---
+1 | Sequence identifier
+2 | Bitwise flag encoding several alignment properties
+3 | Reference sequence name
+4 | 1-based (SAM) or 0-based (BAM) leftmost alignment position
+5 | Alignment quality score
+6 | CIGAR string - run-length encoded alignment description
+7 | Sequence identifier of it's mate/next read
+8 | Alignment position of the mate/next read
+9 | Observed DNA fragment length
+10 | Read sequence
+11 | Phred-scaled base quality scores
+12+ | Optional TAG:TYPE:VALUE data descriptors
+
+Possible problems:
+* Missing fields (e.g. pulse-field data for PacBio reads)
+* Missing metadata
+* Incorrect bitwise flag settings (column 2)
+
+### Interpreting a bitwise flag
+
+Description | Decimal
+:--- | :---
+Read paired | 1
+Read mapped in proper pair | 2
+Read unmapped | 4
+Mate unmapped | 8
+Read reverse strand | 16
+Mate reverse strand | 32
+First in pair | 64
+Second in pair | 128
+Not primary alignment | 256
+Read fails platform/vendor quality checks | 512
+Read is PCR or optical duplicate | 1024
+Supplementary alignment | 2048
+
+A bitwise flag of 67 for example is written in binary as `000001000011`. This is read from the right, saying the 
+first column is true, the second column is true, and the seventh column is true, which correspond to the 1st, 2nd, and
+7th rows in the table above. This translates a score of 67 as meaning: the read is paired, the read is mapped in a proper
+pair, and the read is the first in the pair. As the third, fourth, and ninth bits are also false, this means that a score of
+67 also states the read is mapped, and it's mate is also mapped, and it is a primary alignment. 
 
 ## HDF5
 
