@@ -22,7 +22,7 @@ apply_krakenrp () {
    ASSEMBLY="$1" # The assembly is the first parameter to this function. This file must end in .fasta
    PREFIX=$( basename "$ASSEMBLY" .fasta )
    echo "Running Kraken2: $ASSEMBLY"
-kraken2 --threads "$CPUS" --db "$KRAKEN2DB" --report "${PREFIX}_kraken.rpt" --gzip-compressed --paired "$READ1" "$READ2" > "${PREFIX}_kraken.tsv"
+   kraken2 --threads "$CPUS" --db "$KRAKEN2DB" --report "${PREFIX}_kraken.rpt" --gzip-compressed --paired "$READ1" "$READ2" > "${PREFIX}_kraken.tsv"
    ktImportTaxonomy <( cut -f2,3 "${PREFIX}_kraken.tsv" ) -o "${PREFIX}_kraken_krona.html"
 }
 
@@ -53,7 +53,7 @@ apply_krakenasm () {
    ASSEMBLY="$1" # The assembly is the first parameter to this function. This file must end in .fasta
    PREFIX=$( basename "$ASSEMBLY" .fasta )
    echo "Running Kraken2: $ASSEMBLY"
-   kraken2 --threads "${CPUS:-10}" --db "$KRAKEN2DB" --report "${PREFIX}_kraken.rpt" "$ASSEMBLY" > "${PREFIX}_kraken.tsv"
+   kraken2 --threads "$CPUS" --db "$KRAKEN2DB" --report "${PREFIX}_kraken.rpt" "$ASSEMBLY" > "${PREFIX}_kraken.tsv"
    ktImportTaxonomy <( cut -f2,3 "${PREFIX}_kraken.tsv" ) -o "${PREFIX}_kraken_krona.html"
 }
 
