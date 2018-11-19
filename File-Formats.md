@@ -144,8 +144,8 @@ sequences, often as an intermediate format of assemblers.
 
 Each record in a GFA file is one line long, and starts with a one-letter character to describe the information that follows.
 
-| H VN:Z:1.0 | Header |
 | --- | --- |
+| H VN:Z:1.0 | Header |
 | S 11 ACCTT | Segment | 
 | S 12 TCAAGG | Segment |
 | S 13 CTTGATT | Segment |
