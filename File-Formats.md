@@ -47,7 +47,7 @@ CCCFFFFFHHHHHJIIIJHIJJHIJJJJJJJJJJJIJJJIJJJJJIIIJJIJJJJGIJJJJH
 The header information can be broken down as follows:
 
 Header part | Description 
-:--- | : --- 
+:--- | :--- 
 HWI-ST486 | The unique instrument name
 212 | The run ID
 D0C8BACXX | The flowcell ID
@@ -71,7 +71,7 @@ PacBio headers also include a lot of meta data
 The header information can be broken down as follows:
 
 Header part | Description
-:--- | : --- 
+:--- | :--- 
 m | movie
 140415_143853 | The run start time `yymmdd_hhmmss`
 42175 | The Instrument serial number
