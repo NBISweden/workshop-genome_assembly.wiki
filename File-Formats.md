@@ -55,12 +55,31 @@ D0C8BACXX | The flowcell ID
 1101 | The tile number on the flowcell
 2365 | The x-coordinate within the tile
 1998 | The y-coordinate with the tile
-1 / 2 | The member of a pair, 1 or 2 (paired-end or mate-pair reads only)
+1 | The member of a pair, 1 or 2 (paired-end or mate-pair reads only)
 Y | Y if the read fails Illumina's quality filter, N otherwise
 0 | Control bits
 ATTCCT | The adapter barcode index
 
 ### PacBio meta data
+
+PacBio headers also include a lot of meta data
+
+```
+@m140415_143853_42175_c100635972550000001823121909121417_s1_p0/533/3100_11230
+```
+
+The header information can be broken down as follows:
+
+Header part | Description 
+:--- | : --- 
+m | movie
+140415_143853 | The run start time `yymmdd_hhmmss`
+42175 | The Instrument serial number
+c100635972550000001823121909121417 | The SMRT Cell barcode
+s1 | Set number (deprecated)
+p0 | Part number
+553 | ZMW hole number
+3100_11230 | The subread region (`start_stop`)
 
 ## Fasta
 
