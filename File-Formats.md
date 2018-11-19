@@ -98,7 +98,9 @@ Possible problems:
 
 ### Interpreting a bitwise flag
 
-A bitwise flag is the sum of the values below, encoding multiple properties for a read. E.g 67 = 1 + 2 + 64.
+A bitwise flag is the sum of the values below, encoding multiple properties for a read. 
+
+For example, 67 = 1 + 2 + 64.
 
 Description | Decimal
 :--- | :---
