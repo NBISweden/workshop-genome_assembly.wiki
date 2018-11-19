@@ -185,6 +185,9 @@ translated directly into Fastq or BAM format now.
 
 HDF5 tools is a package that lets you view the data and hierarchy within the data.
 
+Possible problems:
+* Unable to extract the sequence and quality scores. The files need to be run through a base-caller first, after which sequence and quality scores should be available.
+
 ## GFA
 
 GFA is the Graphical Fragment Assembly format. It is commonly used to store relationships between
