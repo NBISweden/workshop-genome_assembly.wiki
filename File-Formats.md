@@ -46,20 +46,19 @@ CCCFFFFFHHHHHJIIIJHIJJHIJJJJJJJJJJJIJJJIJJJJJIIIJJIJJJJGIJJJJH
 
 The header information can be broken down as follows:
 
-| Header part | Description|
-| :--- | : --- |
-| HWI-ST486 | The unique instrument name |
-| 212 | The run ID |
-| D0C8BACXX | The flowcell ID |
-| 6 | The flowcell lane |
-| 1101 | The tile number on the flowcell |
-| 2365 | The x-coordinate within the tile |
-| 1998 | The y-coordinate with the tile |
-| 1 / 2 | The member of a pair, 1 or 2 (paired-end or mate-pair reads only) |
-| Y | Y if the read fails Illumina's quality filter, N otherwise |
-| 0 | Control bits |
-| ATTCCT | The adapter barcode index |
-
+Header part | Description 
+:--- | : --- 
+HWI-ST486 | The unique instrument name
+212 | The run ID
+D0C8BACXX | The flowcell ID
+6 | The flowcell lane
+1101 | The tile number on the flowcell
+2365 | The x-coordinate within the tile
+1998 | The y-coordinate with the tile
+1 / 2 | The member of a pair, 1 or 2 (paired-end or mate-pair reads only)
+Y | Y if the read fails Illumina's quality filter, N otherwise
+0 | Control bits
+ATTCCT | The adapter barcode index
 
 ### PacBio meta data
 
