@@ -31,6 +31,26 @@ Possible problems:
 
 ### Illumina meta data
 
+Illumina data includes lots of meta data in the header than can be helpful to determining things like merged samples, or barcode mixups.
+
+```
+@HWI-ST486:212:D0C8BACXX:6:1101:2365:1998 1:N:0:ATTCCT 
+CTTATCGGATCGATCCCAGTTTGGGCTTGTAAACGGTGAATCCTCAAAGACCACCAATGTTG   
++  
+CCCFFFFFHHHHHJJJJJJHIJIIJGGJGFEGIGHIBFGHJIJIICHIIIDHGGIGIGHEFG   
+@HWI-ST486:212:D0C8BACXX:6:1101:2365:1998 2:N:0:ATTCCT   
+TAACCGAGCAAACAAAAGTTGGTTGTCACAAATTGTAATGACCTGATTAAACTTGATTTTTT   
++  
+CCCFFFFFHHHHHJIIIJHIJJHIJJJJJJJJJJJIJJJIJJJJJIIIJJIJJJJGIJJJJH
+```
+
+The header information can be broken down as follows:
+
+| Header part | Description|
+| :--- | : --- |
+| HWI-ST486 
+
+
 ### PacBio meta data
 
 ## Fasta
