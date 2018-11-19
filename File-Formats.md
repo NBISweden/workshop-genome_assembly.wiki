@@ -70,7 +70,7 @@ PacBio headers also include a lot of meta data
 
 The header information can be broken down as follows:
 
-Header part | Description 
+Header part | Description
 :--- | : --- 
 m | movie
 140415_143853 | The run start time `yymmdd_hhmmss`
