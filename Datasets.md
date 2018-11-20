@@ -27,6 +27,7 @@ Ecoli K12 substrain MG1655 | [[https://github.com/PacificBiosciences/DevNet/wiki
 Description | Location
 :--- | :--- 
 Ecoli K12 substrain MG1655 | [[https://s3-eu-west-1.amazonaws.com/ont-research/medaka_walkthrough.tar.gz]] 
+Zymo Mock Community | [[https://github.com/LomanLab/mockcommunity]]
 
 ## 10X Genomics
 
