@@ -1,5 +1,8 @@
 # Datasets
 
+Special tags:
+* [**WGA**]: Whole Genome Amplified.
+
 ## Multiple platforms for a Species:
 
 ### Ecoli K12 substrain MG1655
