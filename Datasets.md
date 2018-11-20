@@ -9,7 +9,14 @@ Platform | Location
 Illumina | [[https://www.ebi.ac.uk/ena/data/view/ERX008638]]
 PacBio | [[https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly]] 
 ONT Nanopore | [[https://s3-eu-west-1.amazonaws.com/ont-research/medaka_walkthrough.tar.gz]] 
- 
+
+### Plasmodium knowlesi
+
+Platform | Location
+:--- | :--- 
+PacBio | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
+Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
+
 ## Illumina 
 
 Description | Location
