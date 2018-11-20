@@ -17,7 +17,8 @@ ONT Nanopore | [[https://s3-eu-west-1.amazonaws.com/ont-research/medaka_walkthro
 
 Platform | Location
 :--- | :--- 
-PacBio, Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
+PacBio | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
+Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
 
 ## Illumina 
 
