@@ -40,3 +40,4 @@ Many species | [[https://support.10xgenomics.com/de-novo-assembly/datasets]]
 
 Description | Location
 :--- | :--- 
+Human | [[https://www.ebi.ac.uk/ena/data/view/SRR6675327]]
