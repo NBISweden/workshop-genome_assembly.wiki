@@ -32,6 +32,7 @@ Ecoli K12 substrain MG1655 | [[https://www.ebi.ac.uk/ena/data/view/ERX008638]]
 Description | Location
 :--- | :--- 
 Ecoli K12 substrain MG1655 | [[https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly]] 
+[**WGA**] Arabidopsis thaliana | [[https://www.ebi.ac.uk/ena/data/view/ERX2095150]]
 
 ## Nanopore (Oxford Nanopore Technologies - ONT)
 
