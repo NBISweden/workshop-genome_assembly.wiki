@@ -22,7 +22,7 @@ Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
 Description | Location
 :--- | :--- 
 Ecoli K12 substrain MG1655 | [[https://www.ebi.ac.uk/ena/data/view/ERX008638]]
-**WGA** Cryptosporidium parvum | [[https://www.ebi.ac.uk/ena/data/view/SRX1522147]]
+[**WGA**] Cryptosporidium parvum | [[https://www.ebi.ac.uk/ena/data/view/SRX1522147]]
 
 ## PacBio
 
