@@ -8,39 +8,45 @@
 
 ## Read QC:
 
-* [[Fastq Validation]]:
-* [[Data Quantity]]:
-* [[FastQC]]:
-* [[Kmer Analysis Toolkit]]:
-* [[Kraken]]:
-* [[FastQ Screen]]:
+* [[Fastq Validation]]: Format validation
+* [[Data Quantity]]: Data quantity assessment
+* [[FastQC]]: General data property assessment, Illumina
+* [[Kmer Analysis Toolkit]]: Data quantity assessment, Bias evaluation, Illumina
+* [[Kraken]]: Data contamination assessment
+* [[FastQ Screen]]: Data contamination assessment
 
 ## Filtering:
 
-* [[Subsampling]]:
-* [[Reference Filtering]]:
-* [[Normalisation]]:
+* [[Trimmomatic]]: Adapter trimming 
+* [[Subsampling]]: Data reduction
+* [[Normalisation]]: Data reduction
+* [[Reference Filtering]]: Contaminant removal
 
 ## Assemblers:
-* [[Spades]]:
-* [[Canu]]:
-* [[Miniasm]]:
-* [[MaSuRCA]]:
+
+* [[Spades]]: Illumina, Hybrid
+* [[Canu]]: ONT, PacBio
+* [[Miniasm]]: ONT, PacBio
+* [[MaSuRCA]]: Illumina, Hybrid
 
 ## Consensus, and Polishing:
-* [[Racon]]:
-* [[Pilon]]:
-* [[Arrow]]:
-* [[Quiver]]:
+
+* [[Racon]]: Illumina, ONT, PacBio.
+* [[Pilon]]: Illumina, (ONT, PacBio).
+* [[Arrow]]: PacBio Sequel
+* [[Quiver]]: PacBio RSII
+* [[Medaka]]: ONT base level
+* [[Nanopolish]]: ONT signal level
 
 ## Assembly QC:
-* [[Quast]]:
-* [[Kmer Analysis Toolkit]]:
-* [[Kraken]]:
-* [[FRCBam]]:
-* [[TigMint]]:
-* [[Busco]]:
-* [[Bandage]]:
-* [[HBAR-DTK]]:
-* [[Blobtools]]:
-* [[Blast]]:
+
+* [[Quast]]: Assembly sequence metrics
+* [[Kmer Analysis Toolkit]]: Assembly completeness metrics, Illumina
+* [[FRCBam]]: Assembly accuracy metrics, Illumina
+* [[TigMint]]: Assembly accuracy metrics, 10X, (ONT?, PacBio?)
+* [[Busco]]: Assembly gene space metrics
+* [[Bandage]]: Assembly graph visualisation and manipulation
+* [[HBAR-DTK]]: PacBio HGAP assembler graph visualisation, (any Celera based assembler).
+* [[Blast]]: Assembly contamination metrics
+* [[Blobtools]]: Assembly contamination metrics
+* [[Kraken]]: Assembly contamination metrics
