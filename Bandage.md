@@ -34,7 +34,8 @@ cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${ANNOTATION}"
 awk '$1 == "P" { split($3,a,","); for (i in a) { print a[i] "\t" $2} }' "$GFA_FILE" | cut -f1-6 -d"_" > "${CONTIG_SEGMENT_ID}"
 
 # Merge data on the contig names, printing also rows that have no blast hit (left join)
-join -1 2 -2 1 -a 1 <( sort -k2,2 "${CONTIG_SEGMENT_ID}" ) <( sort -k1,1 "${ANNOTATION}" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
+printf "Node,Contig Name,Blast species\n" > "${PREFIX}_bandage_labels.csv"
+join -1 2 -2 1 -a 1 <( sort -k2,2 "${CONTIG_SEGMENT_ID}" ) <( sort -k1,1 "${ANNOTATION}" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," >> "${PREFIX}_bandage_labels.csv"
 ```
 
 Manipulation for a project:
