@@ -24,15 +24,17 @@ Blast labels for all segments from a spades GFA:
 GFA_FILE=spades_k21-55_full.gfa
 BLAST_FILE=spades_k21-55_full_blast_alignment.tsv
 PREFIX=$(basename "$BLAST_FILE" _blast_alignment.tsv )
+ANNOTATION=$(mktemp)
+CONTIG_SEGMENT_ID=$(mktemp)
 
 # Get blast annotations - Column 1 and 15, and keep first hit only. (Manipulate as necessary to keep relevant info, e.g. Domain, etc)
-cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${PREFIX}_blast_annotation.tsv"
+cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${ANNOTATION}"
 
 # Get Segment ID's and Path ID's from GFA - manipulating a spades style GFA.
-awk '$1 == "P" { split($3,a,","); for (i in a) { print a[i] "\t" $2} }' "$GFA_FILE" | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
+awk '$1 == "P" { split($3,a,","); for (i in a) { print a[i] "\t" $2} }' "$GFA_FILE" | cut -f1-6 -d"_" > "${CONTIG_SEGMENT_ID}"
 
 # Merge data on the contig names, printing also rows that have no blast hit (left join)
-join -1 2 -2 1 -a 1 <( sort -k2,2 "${PREFIX}_node_contig_names.tsv" ) <( sort -k1,1 "${PREFIX}_blast_annotation.tsv" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
+join -1 2 -2 1 -a 1 <( sort -k2,2 "${CONTIG_SEGMENT_ID}" ) <( sort -k1,1 "${ANNOTATION}" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
 ```
 
 Manipulation for a project:
