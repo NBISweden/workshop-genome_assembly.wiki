@@ -1,6 +1,13 @@
 # Tools used by NBIS.
 
+## Basecalling and Format conversion:
+
+* [[Flappie]]: ONT Fast5 base-calling and Fastq conversion.  
+* [[SMRT Tools]]: PacBio HDF5 format conversion to BAM and Fastq.
+* [[Seqret]]: General format conversion tool, including Sanger trace signals to Fasta and Fastq
+
 ## Read QC:
+
 * [[Fastq Validation]]:
 * [[Data Quantity]]:
 * [[FastQC]]:
@@ -9,7 +16,7 @@
 * [[FastQ Screen]]:
 
 ## Filtering:
-* [[Format Conversion]]:
+
 * [[Subsampling]]:
 * [[Reference Filtering]]:
 * [[Normalisation]]:
