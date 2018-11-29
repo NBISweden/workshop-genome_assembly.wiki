@@ -19,7 +19,7 @@ Bandage image $GFA ${GFA/.gfa/.png}
 
 ## Filtering GFA's to make CSV files.
 
-Simplified partial CSV label.
+Blast labels for all segments from a spades GFA:
 ```
 GFA_FILE=spades_k21-55_full.gfa
 BLAST_FILE=spades_k21-55_full_blast_alignment.tsv
@@ -29,10 +29,10 @@ PREFIX=$(basename "$BLAST_FILE" _blast_alignment.tsv )
 cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${PREFIX}_blast_annotation.tsv"
 
 # Get Segment ID's and Path ID's from GFA - manipulating a spades style GFA.
-grep "^P" "$GFA_FILE" | cut -f2,3 | cut -f1 -d, | awk '{ print $2 "\t" $1 }' | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
+awk '$1 == "P" { split($3,a,","); for (i in a) { print a[i] "\t" $2} }' "$GFA_FILE" | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
 
-# Merge data on the contig names
-join -1 2 -2 1 <( sort -k2,2 "${PREFIX}_node_contig_names.tsv" ) <( sort -k1,1 "${PREFIX}_blast_annotation.tsv" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
+# Merge data on the contig names, printing also rows that have no blast hit (left join)
+join -1 2 -2 1 -a 1 <( sort -k2,2 "${PREFIX}_node_contig_names.tsv" ) <( sort -k1,1 "${PREFIX}_blast_annotation.tsv" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
 ```
 
 Manipulation for a project:
