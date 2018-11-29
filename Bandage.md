@@ -25,7 +25,7 @@ GFA_FILE=spades_k21-55_full.gfa
 BLAST_FILE=spades_k21-55_full_blast_alignment.tsv
 PREFIX=$(basename "$BLAST_FILE" _blast_alignment.tsv )
 
-# Get blast annotations - Column 1 and 15, and keep first hit only.
+# Get blast annotations - Column 1 and 15, and keep first hit only. (Manipulate as necessary to keep relevant info, e.g. Domain, etc)
 cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${PREFIX}_blast_annotation.tsv"
 
 # Get Segment ID's and Path ID's from GFA - manipulating a spades style GFA.
