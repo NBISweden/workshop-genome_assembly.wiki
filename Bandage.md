@@ -29,7 +29,7 @@ PREFIX=$(basename "$BLAST_FILE" _blast_alignment.tsv )
 cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${PREFIX}_blast_annotation.tsv"
 
 # Get Segment ID's and Path ID's from GFA - manipulating a spades style GFA.
-grep "^P" "GFA_FILE" | cut -f2,3 | cut -f1 -d, | awk '{ print $2 "\t" $1 }' | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
+grep "^P" "$GFA_FILE" | cut -f2,3 | cut -f1 -d, | awk '{ print $2 "\t" $1 }' | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
 
 # Merge data on the contig names
 join -1 2 -2 1 <( sort -k2,2 "${PREFIX}_node_contig_names.tsv" ) <( sort -k1,1 "${PREFIX}_blast_annotation.tsv" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
