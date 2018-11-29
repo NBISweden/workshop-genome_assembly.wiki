@@ -226,3 +226,4 @@ Possible problems:
 * GFA segments are not 1-to-1 with Fasta sequences (Path entries should be 1-to-1 with Fasta in this case, but then path sequences need to be inferred).
 * Segment sequence is `*` instead of nucleotides (There should be a corresponding fasta where segments are 1-to-1 with sequences in the fasta).
 * Graph visualization of the link relationships can be misleading when paths correspond 1-to-1 with the fasta, rather than the segments. 
+* Neither GFA segments nor GFA paths correspond 1-to-1 with Fasta. In this case, GFA path identifiers are usually the contig names followed by an underscore and then a number. Multiple GFA segments have been collapsed into a single contig, and the segment ID's are obtained by removing the underscore and number and merging obtained path IDs.
