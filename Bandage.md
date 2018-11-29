@@ -17,7 +17,25 @@ GFA="${FILES[$JOB]}"
 Bandage image $GFA ${GFA/.gfa/.png}
 ```
 
-Command:
+## Filtering GFA's to make CSV files.
+
+Simplified partial CSV label.
+```
+GFA_FILE=spades_k21-55_full.gfa
+BLAST_FILE=spades_k21-55_full_blast_alignment.tsv
+PREFIX=$(basename "$BLAST_FILE" _blast_alignment.tsv )
+
+# Get blast annotations - Column 1 and 15, and keep first hit only.
+cut -f1,15 "$BLAST_FILE" | sort -u -k1,1 > "${PREFIX}_blast_annotation.tsv"
+
+# Get Segment ID's and Path ID's from GFA - manipulating a spades style GFA.
+grep "^P" "GFA_FILE" | cut -f2,3 | cut -f1 -d, | awk '{ print $2 "\t" $1 }' | cut -f1-6 -d"_" > "${PREFIX}_node_contig_names.tsv"
+
+# Merge data on the contig names
+join -1 2 -2 1 <( sort -k2,2 "${PREFIX}_node_contig_names.tsv" ) <( sort -k1,1 "${PREFIX}_blast_annotation.tsv" ) -t $'\t' -o 1.1,1.2,2.2 | tr "\t" "," > "${PREFIX}_bandage_labels.csv"
+```
+
+Manipulation for a project:
 ```
 # Makes Label files for csvs
 #!/usr/bin/env bash
