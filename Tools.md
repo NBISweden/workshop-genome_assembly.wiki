@@ -1,4 +1,4 @@
-# Tools used by NBIS.
+# Scripts and Code snippets for tools used in Genome Assembly.
 
 ## Basecalling and Format conversion:
 
@@ -28,6 +28,11 @@
 * [[Canu]]: ONT, PacBio
 * [[Miniasm]]: ONT, PacBio
 * [[MaSuRCA]]: Illumina, Hybrid
+
+## Scaffolding, Gap-Filling, and Assembly reconciliation
+
+* [[Salsa]]: Reference-free Hi-C scaffolding 
+* [[RaGOO]]: Reference-aided Hi-C scaffolding
 
 ## Consensus, and Polishing:
 
