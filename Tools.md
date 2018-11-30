@@ -43,6 +43,7 @@
 * [[Quast]]: Assembly sequence metrics
 * [[Kmer Analysis Toolkit]]: Assembly completeness metrics, Illumina
 * [[FRCBam]]: Assembly accuracy metrics, Illumina
+* [[NucBreak]]: Assembly accuracy metrics, Illumina
 * [[TigMint]]: Assembly accuracy metrics, 10X, (ONT?, PacBio?)
 * [[Busco]]: Assembly gene space metrics
 * [[Bandage]]: Assembly graph visualisation and manipulation
