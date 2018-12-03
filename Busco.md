@@ -2,6 +2,7 @@
 
 Notes:
 * Training species found here: http://bioinf.uni-greifswald.de/augustus/ (e.g. default for Eukaryote is Drosophila)
+* `--long` enables Optimization mode for Augustus self-training. May improve results for non-model organisms.
 
 Command:
 ```
