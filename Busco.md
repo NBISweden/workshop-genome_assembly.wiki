@@ -24,7 +24,7 @@ apply_busco () {
 	LINEAGE="$2"		# The lineage is the second parameter to this function
 	PREFIX="$(basename "$ASSEMBLY" .fasta )_busco-$(basename "$LINEAGE" _odb9 )-line"
 	run_BUSCO.py -i "$ASSEMBLY" -l "$LINEAGE" -c "$CPUS" -m genome -o "${PREFIX}"
-	rsync -av "*${PREFIX}*" "$WORKDIR/"
+	rsync -av *${PREFIX}* $WORKDIR/
 }
 
 PAR1=()
