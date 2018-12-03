@@ -33,6 +33,9 @@
 
 * [[Salsa]]: Reference-free Hi-C scaffolding 
 * [[RaGOO]]: Reference-aided Hi-C scaffolding
+* [[Metassembler]]: Assembly reconciliation
+* [[GAM-NGS]]: Assembly reconciliation
+* [[NucMerge]]: Assembly reconciliation
 
 ## Consensus, and Polishing:
 
