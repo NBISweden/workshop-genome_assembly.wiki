@@ -1,7 +1,7 @@
 ## Busco: Core gene space completion estimate
 
 Notes:
-*
+* Training species found here: http://bioinf.uni-greifswald.de/augustus/ (e.g. default for Eukaryote is Drosophila)
 
 Command:
 ```
