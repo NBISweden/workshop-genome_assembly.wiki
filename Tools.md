@@ -28,6 +28,8 @@
 * [[Canu]]: ONT, PacBio
 * [[Miniasm]]: ONT, PacBio
 * [[MaSuRCA]]: Illumina, Hybrid
+* [[wtdbg2]]: ONT, PacBio
+* [[Marvel]]: ONT, PacBio - Assembler for highly repetitive genomes
 
 ## Scaffolding, Gap-Filling, and Assembly reconciliation
 
