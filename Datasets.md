@@ -20,12 +20,14 @@ Platform | Location
 PacBio | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
 Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJNA377737]]
 
-### Solanum verrucosum (wild potato)
+### Solanum verrucosum (wild potato) - 722 Mbp - diploid
 
 Platform | Location
 :--- | :--- 
+Illumina PCR-free (x2 types) | [[https://www.ebi.ac.uk/ena/data/view/PRJEB20860]]
+Illumina Mate-pair | [[https://www.ebi.ac.uk/ena/data/view/PRJEB20860]]
 PacBio | [[https://www.ebi.ac.uk/ena/data/view/PRJEB20860]]
-Hi-C | [[https://www.ebi.ac.uk/ena/data/view/PRJEB20860]]
+Hi-C (Dovetail Chicago) | [[https://www.ebi.ac.uk/ena/data/view/PRJEB20860]]
 
 ## Illumina 
 
