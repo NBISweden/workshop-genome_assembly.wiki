@@ -2,7 +2,7 @@
 
 ## Basecalling and Format conversion:
 
-* [[Flappie]]: ONT Fast5 base-calling and Fastq conversion.  
+* [[Flappie]]: ONT Fast5 base-calling and Fastq conversion ( > R9.X ).  
 * [[SMRT Tools]]: PacBio HDF5 format conversion to BAM and Fastq.
 * [[Seqret]]: General format conversion tool, including Sanger trace signals to Fasta and Fastq
 
