@@ -21,6 +21,8 @@
 * [[Subsampling]]: Data reduction
 * [[Normalisation]]: Data reduction
 * [[Reference Filtering]]: Contaminant removal
+* [[Pacasus]]: Chimeric read correction for long read WGA data
+* [[yacrd]]: Chimeric read detection for long read data. 
 
 ## Assemblers:
 
