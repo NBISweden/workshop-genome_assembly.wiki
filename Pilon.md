@@ -1,6 +1,6 @@
 ## Pilon: Polishing assemblies
 Notes:
-* Memory requirements: Estimated 1 Gb of Memory for every Mb of sequence.
+* Memory requirements: Estimated 1 Gb of Memory for every Mb of sequence. Use `java -d64 -Xmx2t` for allocating 2 Tb to a Java JVM as the maximum heap size.    
 * Pilon is optimised for Illumina data, but the BAM can contain any sequences, e.g. from PacBio.
 * Pilon can be used in the same way with a BAM file from LongRanger to polish with 10X genomics data.
 
