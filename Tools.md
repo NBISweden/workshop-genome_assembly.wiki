@@ -46,8 +46,8 @@
 
 ## Consensus, and Polishing:
 
-* [[Racon]]: Illumina, ONT, PacBio.
-* [[Pilon]]: Illumina, (ONT, PacBio).
+* [[Racon]]: Illumina, ONT, PacBio, 10X.
+* [[Pilon]]: Illumina, (ONT, PacBio, 10X).
 * [[Arrow]]: PacBio Sequel
 * [[Quiver]]: PacBio RSII
 * [[Medaka]]: ONT base level
