@@ -1,5 +1,6 @@
 ## Pilon: Polishing assemblies
 Notes:
+* Memory requirements: Estimated 1 Gb of Memory for every Mb of sequence.
 * Pilon is optimised for Illumina data, but the BAM can contain any sequences, e.g. from PacBio.
 * Pilon can be used in the same way with a BAM file from LongRanger to polish with 10X genomics data.
 
