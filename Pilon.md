@@ -55,3 +55,69 @@ apply_pilon () {
 ALIGNMENT="${FILES[$JOB]}"
 apply_pilon "$ALIGNMENT"
 ```
+
+Summarising the changes from a Pilon `${PREFIX}.changes` file:
+
+```awk
+{
+        if ($3 == "." || $4 == ".") {
+                # Indel
+                indels++
+                if($3 == "." ){
+                        insertions[insertionslen++] = length($4)
+                } else {
+                        deletions[deletionslen++] = length($3)
+                }
+        } else if ($3 ~ /[ACGT]/ && $4 ~ /[ACGT]/) {
+                # SNP
+                snps++
+        } else {
+                # larger change
+                svs++
+                structural[structurallen++] = length($3) " -> " length($4)
+        }
+}
+END {
+        printf("Total number of changes:             %d\n", NR)
+        printf("Number of single nucleotide changes: %d\n", snps)
+        printf("Number of indels:                    %d\n", indels)
+        printf("Number of segmental changes:         %d\n", svs)
+        for( i = 0; i < insertionslen; i++ ){
+                print insertions[i] > "insertion_size.txt"
+        }
+        for( i = 0; i < deletionslen; i++ ){
+                print deletions[i] > "deletion_size.txt"
+        }
+        for( i = 0; i < structurallen; i++ ){
+                print structural[i] > "segment_size.txt"
+        }
+}
+```
+
+The file `insertion_size.txt` contains the size of each insertion, line by line. The file `deletion_size.txt` contains
+the size of each deletion, line by line. The file `segment_size.txt` contains the size of starting segment and size of
+end segment for each large change made. These can be plotted as histograms using a tool such as `R`.
+
+### Polishing with 10X genomics data:
+
+Notes:
+* 10X's documentation states the reference should have 500 contigs or less. This does not actually matter
+and the tool will not complain if there are more contigs. 
+* If you want to follow 10X's documentation, a bin-packing tool was written which will pack and unpack the assembly
+here: https://github.com/NBISweden/GAAS/tree/master/assembly/utilities/binpack
+
+Create an alignment using 10X's own tools:
+
+```bash
+#!/usr/bin/env bash
+
+PREFIX=species
+ASSEMBLY=/path/to/assembly
+FASTQDIR=/path/to/fastq/files/directory
+ALN_REF="refdata-$(basename $ASSEMBLY .fasta)"
+
+longranger mkref "$ASSEMBLY"
+longranger align --id="$PREFIX" --fastqs="$FASTQDIR" --reference="$ALN_REF"
+```
+
+Then run Pilon as normal with the bam in `$PREFIX/outs/possorted_bam.bam`.
