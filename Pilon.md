@@ -4,8 +4,9 @@ Notes:
 * Pilon is optimised for Illumina data, but the BAM can contain any sequences, e.g. from PacBio.
 * Pilon can be used in the same way with a BAM file from LongRanger to polish with 10X genomics data.
 
-Making an Illumina read bam:
-```
+### Making an Illumina read bam:
+
+```bash
 #!/usr/bin/env bash
 module load bioinfo-tools bwa samtools
 CPUS="${SLURM_NPROCS:-8}"
@@ -35,8 +36,8 @@ align_reads "$FASTA" "$DATA_DIR/${SAMPLE_PREFIX}_R"{1,2}.fastq.gz
 cd ..
 ```
 
-Command:
-```
+Polishing Command:
+```bash
 #!/usr/bin/env bash
 module load bioinfo-tools Pilon
 CPUS="${SLURM_NPROCS:-4}"
