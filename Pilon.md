@@ -57,7 +57,7 @@ ALIGNMENT="${FILES[$JOB]}"
 apply_pilon "$ALIGNMENT"
 ```
 
-Summarising the changes from a Pilon `${PREFIX}.changes` file:
+An `awk` script summarising the changes from a Pilon `${PREFIX}.changes` file (`summarize_pilon_changes.awk`):
 
 ```awk
 {
