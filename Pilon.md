@@ -99,7 +99,7 @@ The file `insertion_size.txt` contains the size of each insertion, line by line.
 the size of each deletion, line by line. The file `segment_size.txt` contains the size of starting segment and size of
 end segment for each large change made. These can be plotted as histograms using a tool such as `R`.
 
-### Polishing with 10X genomics data:
+### Polishing with 10X genomics data:
 
 Notes:
 * 10X's documentation states the reference should have 500 contigs or less. This does not actually matter
