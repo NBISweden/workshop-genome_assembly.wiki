@@ -1,3 +1,10 @@
+A description of common sequencing technologies used in De novo sequence assembly:
+* Illumina
+* Pacific Biosciences
+* Oxford Nanopore
+* 10X Genomics
+* Hi-C
+
 # Illumina
 
 Illumina produces different types of libraries. The two most common for genomic data are Paired-end (PE) and Mate-pair (MP) libraries.
