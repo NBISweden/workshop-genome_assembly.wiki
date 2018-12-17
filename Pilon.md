@@ -69,7 +69,7 @@ An `awk` script summarising the changes from a Pilon `${PREFIX}.changes` file (`
                 } else {
                         deletions[deletionslen++] = length($3)
                 }
-        } else if ($3 ~ /[ACGT]/ && $4 ~ /[ACGT]/) {
+        } else if ($3 ~ /^[ACGT]$/ && $4 ~ /^[ACGT]$/) {
                 # SNP
                 snps++
         } else {
