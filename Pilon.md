@@ -4,37 +4,9 @@ Notes:
 * Pilon is optimised for Illumina data, but the BAM can contain any sequences, e.g. from PacBio.
 * Pilon can be used in the same way with a BAM file from LongRanger to polish with 10X genomics data.
 
-### Making an Illumina read bam:
+### Polishing with Pilon:
 
-```bash
-#!/usr/bin/env bash
-module load bioinfo-tools bwa samtools
-CPUS="${SLURM_NPROCS:-8}"
-JOB=$SLURM_ARRAY_TASK_ID
-
-DATA_DIR=/path/to/sequences
-FASTA_DIR=/path/to/assemblies
-FILES=( $FASTA_DIR/*-spades_assembly/scaffolds.fasta )
-
-align_reads () {
-	ASSEMBLY="$1" 					# The assembly is the first parameter to this function
-	READ1="$2" 					# The first read pair is the second parameter to this function
-	READ2="$3" 					# The second read pair is the third parameter to this function
-	PREFIX=$SAMPLE_PREFIX				# Make a prefix from the file names
-	ln -s -T "$1" "${PREFIX}.fasta"
-	bwa index "${PREFIX}.fasta"				# Index the assembly prior to alignment
-	bwa mem -t "$CPUS" "${PREFIX}.fasta" "$READ1" "$READ2" | samtools sort -@ "$CPUS" -T "$SNIC_TMP/$PREFIX" -O BAM -o "${PREFIX}_bwa_alignment.bam" -
-	samtools index "${PREFIX}_bwa_alignment.bam"
-	samtools flagstat "${PREFIX}_bwa_alignment.bam" > "${PREFIX}_bwa_alignment.stats"
-}
-
-FASTA="${FILES[$JOB]}"
-SAMPLE_PREFIX=$(basename "${FASTA%-spades_assembly*}" )
-mkdir -p bams
-cd bams
-align_reads "$FASTA" "$DATA_DIR/${SAMPLE_PREFIX}_R"{1,2}.fastq.gz
-cd ..
-```
+See below for code snippits to align Illumina Paired-end data or 10X genomics data.
 
 Polishing Command:
 ```bash
@@ -106,30 +78,6 @@ The file `insertion_size.txt` contains the size of each insertion, line by line.
 the size of each deletion, line by line. The file `segment_size.txt` contains the size of starting segment and size of
 end segment for each large change made. These can be plotted as histograms using a tool such as `R`.
 
-### Polishing with 10X genomics data:
-
-Notes:
-* 10X's documentation states the reference should have 500 contigs or less. This does not actually matter
-and the tool will not complain if there are more contigs. 
-* If you want to follow 10X's documentation, a bin-packing tool was written which will pack and unpack the assembly
-here: https://github.com/NBISweden/GAAS/tree/master/assembly/utilities/binpack
-
-Create an alignment using 10X's own tools:
-
-```bash
-#!/usr/bin/env bash
-
-PREFIX=species
-ASSEMBLY=/path/to/assembly
-FASTQDIR=/path/to/fastq/files/directory
-ALN_REF="refdata-$(basename $ASSEMBLY .fasta)"
-
-longranger mkref "$ASSEMBLY"
-longranger align --id="$PREFIX" --fastqs="$FASTQDIR" --reference="$ALN_REF"
-```
-
-Then run Pilon as normal with the bam in `$PREFIX/outs/possorted_bam.bam`.
-
 ### Count genes affected by Pilon changes.
 
 Here is an awk / bash one-liner that will count how many genes in the GFF are affected by changes made in Pilon. 
@@ -172,3 +120,59 @@ awk -f pilon_2_GFF3.awk ${PREFIX}.changes
         type="*"
 }
 ```
+
+### Making an Illumina read bam:
+
+```bash
+#!/usr/bin/env bash
+module load bioinfo-tools bwa samtools
+CPUS="${SLURM_NPROCS:-8}"
+JOB=$SLURM_ARRAY_TASK_ID
+
+DATA_DIR=/path/to/sequences
+FASTA_DIR=/path/to/assemblies
+FILES=( $FASTA_DIR/*-spades_assembly/scaffolds.fasta )
+
+align_reads () {
+	ASSEMBLY="$1" 					# The assembly is the first parameter to this function
+	READ1="$2" 					# The first read pair is the second parameter to this function
+	READ2="$3" 					# The second read pair is the third parameter to this function
+	PREFIX=$SAMPLE_PREFIX				# Make a prefix from the file names
+	ln -s -T "$1" "${PREFIX}.fasta"
+	bwa index "${PREFIX}.fasta"				# Index the assembly prior to alignment
+	bwa mem -t "$CPUS" "${PREFIX}.fasta" "$READ1" "$READ2" | samtools sort -@ "$CPUS" -T "$SNIC_TMP/$PREFIX" -O BAM -o "${PREFIX}_bwa_alignment.bam" -
+	samtools index "${PREFIX}_bwa_alignment.bam"
+	samtools flagstat "${PREFIX}_bwa_alignment.bam" > "${PREFIX}_bwa_alignment.stats"
+}
+
+FASTA="${FILES[$JOB]}"
+SAMPLE_PREFIX=$(basename "${FASTA%-spades_assembly*}" )
+mkdir -p bams
+cd bams
+align_reads "$FASTA" "$DATA_DIR/${SAMPLE_PREFIX}_R"{1,2}.fastq.gz
+cd ..
+```
+
+### Polishing with 10X genomics data:
+
+Notes:
+* 10X's documentation states the reference should have 500 contigs or less. This does not actually matter
+and the tool will not complain if there are more contigs. 
+* If you want to follow 10X's documentation, a bin-packing tool was written which will pack and unpack the assembly
+here: https://github.com/NBISweden/GAAS/tree/master/assembly/utilities/binpack
+
+Create an alignment using 10X's own tools:
+
+```bash
+#!/usr/bin/env bash
+
+PREFIX=species
+ASSEMBLY=/path/to/assembly
+FASTQDIR=/path/to/fastq/files/directory
+ALN_REF="refdata-$(basename $ASSEMBLY .fasta)"
+
+longranger mkref "$ASSEMBLY"
+longranger align --id="$PREFIX" --fastqs="$FASTQDIR" --reference="$ALN_REF"
+```
+
+Then run Pilon as normal with the bam in `$PREFIX/outs/possorted_bam.bam`.
