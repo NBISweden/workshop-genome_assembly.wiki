@@ -2,8 +2,8 @@
 
 Notes:
 * Arrow needs the pulse field data in order to perform polishing. 
- * Sequel data: Pulse field data is in the BAM files.
- * RSII data: Pulse field data is in the h5 files and data needs to be converted to unaligned BAM format. 
+  * Sequel data: Pulse field data is in the BAM files.
+  * RSII data: Pulse field data is in the h5 files and data needs to be converted to unaligned BAM format. 
 
 Polishing using RSII data:
 ```bash
