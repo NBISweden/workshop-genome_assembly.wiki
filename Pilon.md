@@ -22,7 +22,7 @@ apply_pilon () {
 	BAM=$1
 	PREFIX=$( basename ${BAM%_bwa_alignment.bam} )
 	FASTA=${BAM%_bwa_alignment.bam}.fasta
-	java -jar "$PILON_HOME/pilon.jar" --threads "$CPUS" --genome "$FASTA" --frags "$BAM" --outdir "${PREFIX}-polished_spades_assembly" --output "${PREFIX}-polished_spades_assembly" --tracks --changes
+	java -jar "$PILON_HOME/pilon.jar" --threads "$CPUS" --genome "$FASTA" --frags "$BAM" --outdir "${PREFIX}-polished_spades_assembly" --output "${PREFIX}-polished_spades_assembly" --tracks --changes --vcf
 }
 
 ALIGNMENT="${FILES[$JOB]}"
