@@ -33,13 +33,11 @@ apply_pilon "$ALIGNMENT"
 
 An `awk` script summarising the changes from a Pilon `${PREFIX}.changes` file.
 
-Usage:
-```bash
-awk -f summarize_pilon_changes.awk ${PREFIX}.changes
-```
-
 `summarize_pilon_changes.awk`:
 ```awk
+# USAGE:
+#    awk -f summarize_pilon_changes.awk ${PREFIX}.changes
+
 {
         if ($3 == "." || $4 == ".") {
                 # Indel
@@ -91,13 +89,11 @@ awk '{ split($2,a,":"); if(a[2] ~ /-/){ split(a[2],b,"-"); printf("%s\t%s\t%s\n"
 
 Here is an `awk` script that will take the information in the Pilon Changes file and convert it to GFF3. 
 
-Usage:
-```bash
-awk -f pilon_2_GFF3.awk ${PREFIX}.changes
-```
-
 `pilon_2_GFF3.awk`:
 ```awk
+# USAGE:
+#     awk -f pilon_2_GFF3.awk ${PREFIX}.changes
+
 {
         split($2,a,":")
         if(a[2] ~ /-/){
