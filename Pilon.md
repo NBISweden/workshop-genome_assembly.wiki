@@ -81,7 +81,7 @@ end segment for each large change made. These can be plotted as histograms using
 
 ### Count genes affected by Pilon changes.
 
-Here is an awk / bash one-liner that will count how many genes in the GFF are affected by changes made in Pilon. 
+Here is an `awk` / `bash` one-liner that will count how many genes in the GFF are affected by changes made in Pilon. This command uses `bedtools`.
 
 ```bash
 awk '{ split($2,a,":"); if(a[2] ~ /-/){ split(a[2],b,"-"); printf("%s\t%s\t%s\n",a[1],b[1],b[2]) } else { printf("%s\t%s\t%s\n",a[1],a[2],a[2]) } }' ${PREFIX}.changes | bedtools intersect -wa -a Gene_annotation.gff -b "stdin" | sort -u | wc -l
