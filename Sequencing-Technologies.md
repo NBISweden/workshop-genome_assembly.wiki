@@ -1,4 +1,4 @@
-A description of common sequencing technologies used in De novo sequence assembly:
+A description of common sequencing technologies used in De novo sequence assembly, including diagrams and videos:
 * Illumina
 * Pacific Biosciences
 * Oxford Nanopore
