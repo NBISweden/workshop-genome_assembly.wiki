@@ -63,7 +63,7 @@ An `awk` script summarising the changes from a Pilon `${PREFIX}.changes` file (`
 
 Usage:
 ```bash
-awk -f summarize_pilon_changes.awk Pilon.changes
+awk -f summarize_pilon_changes.awk ${PREFIX}.changes
 ```
 
 ```awk
@@ -135,7 +135,7 @@ Then run Pilon as normal with the bam in `$PREFIX/outs/possorted_bam.bam`.
 Here is an awk / bash one-liner that will count how many genes in the GFF are affected by changes made in Pilon. 
 
 ```bash
-awk '{ split($2,a,":"); if(a[2] ~ /-/){ split(a[2],b,"-"); printf("%s\t%s\t%s\n",a[1],b[1],b[2]) } else { printf("%s\t%s\t%s\n",a[1],a[2],a[2]) } }' Pilon.changes | bedtools intersect -wa -a Gene_annotation.gff -b "stdin" | sort -u | wc -l
+awk '{ split($2,a,":"); if(a[2] ~ /-/){ split(a[2],b,"-"); printf("%s\t%s\t%s\n",a[1],b[1],b[2]) } else { printf("%s\t%s\t%s\n",a[1],a[2],a[2]) } }' ${PREFIX}.changes | bedtools intersect -wa -a Gene_annotation.gff -b "stdin" | sort -u | wc -l
 ```
 
 ### Convert Pilon changes file to GFF3.
@@ -144,7 +144,7 @@ Here is an `awk` script `pilon_2_GFF2.awk` that will take the information in the
 
 Usage:
 ```bash
-awk -f pilon_2_GFF3.awk Pilon.changes
+awk -f pilon_2_GFF3.awk ${PREFIX}.changes
 ```
 
 ```awk
