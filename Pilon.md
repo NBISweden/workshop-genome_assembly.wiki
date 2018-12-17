@@ -122,3 +122,9 @@ longranger align --id="$PREFIX" --fastqs="$FASTQDIR" --reference="$ALN_REF"
 ```
 
 Then run Pilon as normal with the bam in `$PREFIX/outs/possorted_bam.bam`.
+
+### Count genes affected by Pilon changes.
+
+```bash
+awk '{ split($2,a,":"); if(a[2] ~ /-/){ split(a[2],b,"-"); printf("%s\t%s\t%s\n",a[1],b[1],b[2]) } else { printf("%s\t%s\t%s\n",a[1],a[2],a[2]) } }' Pilon.changes | bedtools intersect -a Gene_annotation.gtf -b "stdin" | wc -l
+```
