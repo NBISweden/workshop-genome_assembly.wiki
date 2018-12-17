@@ -96,7 +96,7 @@ Usage:
 awk -f pilon_2_GFF3.awk ${PREFIX}.changes
 ```
 
-`pilon_2_GFF2.awk`:
+`pilon_2_GFF3.awk`:
 ```awk
 {
         split($2,a,":")
