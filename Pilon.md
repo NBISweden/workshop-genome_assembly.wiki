@@ -6,7 +6,7 @@ Notes:
 
 ### Polishing with Pilon:
 
-See below for code snippits to align Illumina Paired-end data or 10X genomics data.
+See below for code snippets to align Illumina Paired-end data or 10X genomics data.
 
 Polishing Command:
 ```bash
