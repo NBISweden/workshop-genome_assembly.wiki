@@ -4,7 +4,8 @@ Notes:
 * Arrow needs the pulse field data in order to perform polishing. 
   * Sequel data: Pulse field data is in the BAM files.
   * RSII data: Pulse field data is in the h5 files and data needs to be converted to unaligned BAM format.
-* `bax2bam` creates what's informally known as a uBAM (unaligned BAM - i.e. it contains sequence and meta data, but no alignment data). 
+* `bax2bam` creates an unaligned BAM - i.e. it contains sequence and meta data, but no alignment data. An alignment
+must be made using `blasr` or `pbalign`, which accept BAM files as input.
 
 Polishing using RSII data:
 ```bash
