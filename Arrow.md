@@ -27,7 +27,7 @@ samtools faidx "$ASSEMBLY"
 bax2bam -o "${PREFIX}" $(find $PACBIO_DATA_DIR -name "*.bax.h5")
 
 # Reads are aligned to assembly - default algorithm is blasr
-pbalign --algorithmOptions=’ –-placeGapConsistently’ --nproc "$CPUS" --tmpDir "$SNIC_TMP" --unaligned "${PREFIX}.unaligned.bam" "${PREFIX}.subreads.bam" "$ASSEMBLY" "$ALIGNMENT"
+pbalign --algorithmOptions='–-placeGapConsistently' --nproc "$CPUS" --tmpDir "$SNIC_TMP" --unaligned "${PREFIX}.unaligned.bam" "${PREFIX}.subreads.bam" "$ASSEMBLY" "$ALIGNMENT"
 
 # Assembly is polished using Arrow.
 arrow --numWorkers "$CPUS" "$ALIGNMENT" -r "$ASSEMBLY" -o "${PREFIX}_polished.fasta" -o "${PREFIX}_polished.fastq" -o "${PREFIX}_variants.gff" -o "${PREFIX}_variants.vcf"
