@@ -9,6 +9,7 @@
 ## Read QC:
 
 * [[Fastq Validation]]: Format validation
+* [[pbvalidate]]: PacBio data validation
 * [[Data Quantity]]: Data quantity assessment
 * [[FastQC]]: General data property assessment, Illumina
 * [[Kmer Analysis Toolkit]]: Data quantity assessment, Bias evaluation, Illumina
