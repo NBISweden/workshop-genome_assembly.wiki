@@ -6,8 +6,7 @@ Notes:
   * RSII data: Pulse field data is in the h5 files and data needs to be converted to unaligned BAM format.
 * `bax2bam` creates an unaligned BAM - i.e. it contains sequence and meta data, but no alignment data. An alignment
 must be made using `blasr` or `pbalign`, which accept BAM files as input.
-* When making an alignment, `blasr` places gaps inconsistently according to their documentation. However, PacBio
-recommends in the same document to place gaps consistently to improve consensus calling (polishing), and variant
+* When making an alignment, `blasr` places gaps inconsistently according to their documentation (https://www.pacb.com/wp-content/uploads/SMRT_Tools_Reference_Guide_v600.pdf). However, PacBio recommends in the same document to place gaps consistently to improve consensus calling (polishing), and variant
 calling. This parameter doesn't appear to be used in any preconfigured PacBio pipeline (for `smrtpipe`). One can
 use the flag `--placeGapConsistently` to consistently place gaps. 
 * Word of mouth suggests that 100X coverage for PacBio is sufficient for polishing, and more may even be detrimental.
