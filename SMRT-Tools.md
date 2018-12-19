@@ -19,7 +19,7 @@ RSII bax.h5 to PacBio XML Data set:
 ```bash
 # Make an XML file for each movie.
 bax2bam -o ${PREFIX}  $( find . -name "*.bax.h5" )
-dataset create --type SubreadSet ${PREFIX}.subreadset.xml ${PREFIX}.subreads.bam
+dataset create ${PREFIX}.subreadset.xml ${PREFIX}.subreads.bam
 ```
 
 Note: The `--output-xml` option of `bax2bam` does not appear to do anything. 
