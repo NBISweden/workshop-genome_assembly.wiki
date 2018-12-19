@@ -21,7 +21,7 @@ RSII bax.h5 to XML:
 bax2bam -o ${PREFIX} --output-xml $( find . -name "*.bax.h5" )
 ```
 
-### Converting BAM to Fastq/Fasta
+### Converting PacBio BAM to Fastq/Fasta
 
 Sometimes the BAMs need to be converted to Fastq or Fasta. 
 
@@ -36,3 +36,18 @@ Fasta:
 ```bash
 bam2fasta -o ${PREFIX} ${PREFIX}.subreads.bam
 ```
+
+### Converting PacBio XML Data sets to Fastq/Fasta
+
+Fastq: 
+
+```bash
+bam2fastq -o ${PREFIX} ${PREFIX}.subreadset.xml
+```
+
+Fasta:
+
+```bash
+bam2fasta -o ${PREFIX} ${PREFIX}.subreadset.xml
+```
+
