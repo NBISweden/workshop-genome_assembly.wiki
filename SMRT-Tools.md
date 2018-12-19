@@ -9,17 +9,20 @@ Notes:
 `SMRT Tools` was designed to operate on data from the PacBio Sequel instrument. In order to use legacy RSII instrument
 data, it needs to be converted to one of these formats.
 
-RSII bax.h5 to BAM:
+RSII bax.h5 to PacBio BAM:
 ```bash
 # Make a BAM file for each movie.
 bax2bam -o ${PREFIX} $( find . -name "*.bax.h5" )
 ```
 
-RSII bax.h5 to XML:
+RSII bax.h5 to PacBio XML Data set:
 ```bash
 # Make an XML file for each movie.
-bax2bam -o ${PREFIX} --output-xml $( find . -name "*.bax.h5" )
+bax2bam -o ${PREFIX}  $( find . -name "*.bax.h5" )
+dataset create --type SubreadSet ${PREFIX}.subreadset.xml ${PREFIX}.subreads.bam
 ```
+
+Note: The `--output-xml` option of `bax2bam` does not appear to do anything. 
 
 ### Converting PacBio BAM to Fastq/Fasta
 
