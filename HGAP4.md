@@ -6,6 +6,7 @@ Notes:
 use the queuing system or run locally)
 * `pbsmrtpipe` can be forced to run locally using `--local-only`.
 * Falcon-Unzip is not compatible with HGAP4 output.
+* If running locally on a node, modify the workflow options accordingly after running `pbsmrtpipe show-workflow-options`.
 
 ### Assembly with HGAP4
 
