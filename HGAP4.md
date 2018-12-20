@@ -2,7 +2,8 @@
 
 Notes:
 * HGAP4 is based on the Falcon assembler. HGAP3 and it's predecessors are a different algorithm.
-* HGAP4 is available through the SMRT Link package (and SMRT Link must be installed correctly)
+* HGAP4 is available through the SMRT Link package (and SMRT Link must be correctly setup to either
+use the queuing system or run locally)
 
 ### Assembly with HGAP4
 
