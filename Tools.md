@@ -30,6 +30,7 @@
 * [[Spades]]: Illumina, Hybrid
 * [[Canu]]: ONT, PacBio
 * [[Miniasm]]: ONT, PacBio
+* [[HGAP4]]: PacBio
 * [[MaSuRCA]]: Illumina, Hybrid
 * [[Abyss]]: Illumina, Hybrid
 * [[wtdbg2]]: ONT, PacBio
