@@ -4,10 +4,11 @@ Notes:
 * HGAP4 is based on the Falcon assembler. HGAP3 and it's predecessors are a different algorithm.
 * HGAP4 is available through the SMRT Link package (and SMRT Link must be correctly setup to either
 use the queuing system or run locally)
+* `pbsmrtpipe` can be forced to run locally using `--local-only`.
 
 ### Assembly with HGAP4
 
-This uses the `smrtpipe` preconfigured pipeline to run HGAP4.
+This uses the `pbsmrtpipe` preconfigured pipeline to run HGAP4.
 
 ```bash
 # 1) Convert subreads BAM to a subreadset XML
