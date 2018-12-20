@@ -1,10 +1,11 @@
 # HGAP4 / Falcon assembly
 
 Notes:
-* HGAP4 is based on the Falcon assembler. HGAP3 and it's predecessors are a different algorithm.
+* HGAP4 is based on the Falcon assembler.
 * HGAP4 is available through the SMRT Link package (and SMRT Link must be correctly setup to either
 use the queuing system or run locally)
 * `pbsmrtpipe` can be forced to run locally using `--local-only`.
+* Falcon-Unzip is not compatible with HGAP4 output.
 
 ### Assembly with HGAP4
 
