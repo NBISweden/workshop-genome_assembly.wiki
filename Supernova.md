@@ -6,7 +6,7 @@ Notes:
 ### Running Supernova
 
 ```bash
-#! usr/bin/env bash
+#! /usr/bin/env bash
 
 set -ueo pipefail
 
