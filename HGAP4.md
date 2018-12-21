@@ -5,7 +5,7 @@ Notes:
 * HGAP4 is available through the SMRT Link package (and SMRT Link must be correctly setup to either
 use the queuing system or run locally)
 * `pbsmrtpipe` can be forced to run locally using `--local-only`.
-* Falcon-Unzip is not compatible with HGAP4 output.
+* Falcon-Unzip is not compatible with HGAP4 output, but the folder structure can be modified with some work. See https://pb-falcon.readthedocs.io/en/latest/hgap4_adapt.html for details.
 * If running locally on a node, modify the workflow options accordingly after running `pbsmrtpipe show-workflow-options`.
 
 ### Assembly with HGAP4
