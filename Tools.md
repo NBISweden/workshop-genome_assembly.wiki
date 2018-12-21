@@ -28,14 +28,15 @@
 ## Assemblers:
 
 * [[Spades]]: Illumina, Hybrid
+* [[MaSuRCA]]: Illumina, Hybrid
+* [[Abyss]]: Illumina, Hybrid
 * [[Canu]]: ONT, PacBio
 * [[Miniasm]]: ONT, PacBio
 * [[HGAP4]]: PacBio
-* [[Falcon-integrate + Falcon-Unzip]]: PacBio
-* [[MaSuRCA]]: Illumina, Hybrid
-* [[Abyss]]: Illumina, Hybrid
+* [[Falcon-integrate + Falcon-Unzip]]: PacBio diploid aware assembler
 * [[wtdbg2]]: ONT, PacBio
 * [[Marvel]]: ONT, PacBio - Assembler for highly repetitive genomes
+* [[Supernova]]: 10X Genomics diploid aware assembler
 
 ## Scaffolding, Gap-Filling, and Assembly reconciliation
 
