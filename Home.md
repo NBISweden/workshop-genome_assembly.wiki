@@ -2,6 +2,8 @@
 
 ## Designing a de novo assembly project
 
+[[Background Literature]]: Important information, concepts, and information on De Novo Assembly.
+
 [[Sequencing Technologies]]: Information on the current technologies used in de novo assembly projects.
 
 ## Working with de novo assembly projects
