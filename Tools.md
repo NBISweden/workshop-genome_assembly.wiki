@@ -42,7 +42,8 @@
 
 * [[Links]]: ONT, PacBio, 10X scaffolding.
 * [[Sealer]]: ONT, PacBio, 10X gap-filling.
-* [[Juicer]]: Hi-C Pipeline
+* [[HapCut2]]: Hi-C Pipeline.
+* [[Juicer]]: Hi-C Pipeline.
 * [[Salsa]]: Reference-free Hi-C scaffolding 
 * [[RaGOO]]: Reference-aided Hi-C scaffolding
 * [[Metassembler]]: Assembly reconciliation
