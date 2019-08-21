@@ -10,6 +10,8 @@
 
 ## Advanced Assembly material.
 
+[Plasmid detection and assembly in genomic and metagenomic data sets](https://genome.cshlp.org/content/29/6/961.full?rss=1): Background material for plasmid assembly.
+
 [Telomere-to-telomere assembly of a complete human X chromosome](https://www.biorxiv.org/content/biorxiv/early/2019/08/16/735928.2.full.pdf): Considerations regarding assembly and polishing of repetitive regions.
 
 [HINGE: long-read assembly achieves optimal repeat resolution](http://m.genome.cshlp.org/content/27/5/747.full.pdf?sid=39918b0d-7a7d-4a12-b720-9238834902fd): Assembly theory for resolving repeats.
