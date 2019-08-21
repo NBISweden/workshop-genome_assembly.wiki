@@ -12,6 +12,8 @@
 
 [Telomere-to-telomere assembly of a complete human X chromosome](https://www.biorxiv.org/content/biorxiv/early/2019/08/16/735928.2.full.pdf): Considerations regarding assembly and polishing of repetitive regions.
 
+[HINGE: long-read assembly achieves optimal repeat resolution](http://m.genome.cshlp.org/content/27/5/747.full.pdf?sid=39918b0d-7a7d-4a12-b720-9238834902fd): Assembly theory for resolving repeats.
+
 ## Alternative methodology
 
 [Chromosome-length haplotigs for yak and cattle from trio binning assembly of an F1 hybrid](https://www.biorxiv.org/content/10.1101/737171v1): A preprint describing breeding a highly heterozygous individual, and sequencing both parents and offspring to assemble a near complete diploid assembly.
