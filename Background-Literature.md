@@ -8,6 +8,10 @@
 
 [Errors in long-read assemblies can critically affect protein prediction](https://www.nature.com/articles/s41587-018-0004-z): A paper on the nature of errors in long-read assemblies. 
 
+## Advanced Assembly material.
+
+[Telomere-to-telomere assembly of a complete human X chromosome](https://www.biorxiv.org/content/biorxiv/early/2019/08/16/735928.2.full.pdf): Considerations regarding assembly and polishing of repetitive regions.
+
 ## Alternative methodology
 
 [Chromosome-length haplotigs for yak and cattle from trio binning assembly of an F1 hybrid](https://www.biorxiv.org/content/10.1101/737171v1): A preprint describing breeding a highly heterozygous individual, and sequencing both parents and offspring to assemble a near complete diploid assembly.
