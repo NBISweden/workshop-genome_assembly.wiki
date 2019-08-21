@@ -8,6 +8,10 @@
 
 [Errors in long-read assemblies can critically affect protein prediction](https://www.nature.com/articles/s41587-018-0004-z): A paper on the nature of errors in long-read assemblies. 
 
+## Assembly validation
+
+[Human contamination in bacterial genomes has created thousands of spurious proteins](https://genome.cshlp.org/content/29/6/954.full?rss=1): The importance of contamination removal.
+
 ## Advanced Assembly material.
 
 [Plasmid detection and assembly in genomic and metagenomic data sets](https://genome.cshlp.org/content/29/6/961.full?rss=1): Background material for plasmid assembly.
