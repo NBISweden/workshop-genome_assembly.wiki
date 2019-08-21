@@ -10,4 +10,4 @@
 
 ## Alternative methodology
 
-[Chromosome-length haplotigs for yak and cattle from trio binning assembly of an F1 hybrid](https://www.biorxiv.org/content/10.1101/737171v1)
+[Chromosome-length haplotigs for yak and cattle from trio binning assembly of an F1 hybrid](https://www.biorxiv.org/content/10.1101/737171v1): A preprint describing breeding a highly heterozygous individual, and sequencing both parents and offspring to assemble a near complete diploid assembly.
