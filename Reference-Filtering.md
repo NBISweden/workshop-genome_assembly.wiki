@@ -1,6 +1,7 @@
 ## Filtering by Reference: Filtering human data that shares genomic sequence with a virus.
 Notes:
 * Dependencies: BWA, Samtools
+* Virus is the genome of interest, Human is the contaminating sequence.
 
 Slurm job index command:
 ```
