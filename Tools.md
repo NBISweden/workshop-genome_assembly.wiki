@@ -16,6 +16,7 @@
 * [[Kmer Analysis Toolkit]]: Data quantity assessment, Bias evaluation, Illumina
 * [[Kraken]]: Data contamination assessment
 * [[FastQ Screen]]: Data contamination assessment
+* [[Mash Screen]]: Data contamination assessment
 
 ## Filtering:
 
@@ -23,7 +24,6 @@
 * [[Subsampling]]: Data reduction
 * [[Normalisation]]: Data reduction
 * [[Reference Filtering]]: Contaminant removal
-* [[Mash Screen]]: Contaminant removal
 * [[Pacasus]]: Chimeric read correction for long read WGA data
 * [[yacrd]]: Chimeric read detection for long read data. 
 
