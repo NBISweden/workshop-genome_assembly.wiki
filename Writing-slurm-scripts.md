@@ -43,7 +43,7 @@ The code in the script is then modified. For example the line `DATA_DIR=/path/to
 
 The next step is to make sure your script runs through. You can do this by testing on the first file pair for example, Sample X (Better practice is to make a short test dataset, for example, by subsampling SampleX).
 
-Submit to SLURM:
+Submit script to SLURM:
 ```bash
 sbatch -A snic2019ABC -n 2 -t 02:00:00 -a 0 run_fastqc.sh
 # -A is the name of the SNIC project (required).
