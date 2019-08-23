@@ -62,3 +62,12 @@ sbatch -A snic2019ABC -n 2 -t 02:00:00 -a 1-2 run_fastqc.sh
 # -a can take ranges and/or comma separated values, e.g. it can look something like -a 0-4,9-11,13,15
 ```
 
+You can check your jobs are either queued or running using the command:
+```bash
+squeue -u $USER
+```
+
+Specifically on Uppmax clusters, a helper script is installed that gives similar information.
+```bash
+jobinfo -u $USER
+```
