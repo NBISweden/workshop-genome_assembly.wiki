@@ -37,7 +37,7 @@ The code snippet above would treat each sample as a separate task to be submitte
 `FILES=( $DATA_DIR/*_R1.fastq.gz )` makes an array containing the paths to all the R1 fastq files, indexed at 0. Therefore,
 `${FILES[0]}` contains the string `/proj/myproject/rawdata/SampleX_R1.fastq.gz`, `${FILES[1]}` contains the string `/proj/myproject/rawdata/SampleY_R1.fastq.gz`, and so on.
 
-In order to run the code snippet above via the SLURM job scheduler, this code should be copy and pasted into a plain text file, and saved as something like `my_script.sh`. For the code snippet above, I would name the script `run_fastqc.sh` for example.
+In order to run the code snippet above via the SLURM job scheduler, that code should be copy and pasted into a plain text file, and saved as something like `my_script.sh`. For the code snippet above, I would name the script `run_fastqc.sh` for example.
 
 The code in the script is then modified. For example the line `DATA_DIR=/path/to/reads` would be changed to point to the directory where the compressed fastq files to be analysed are stored.
 
