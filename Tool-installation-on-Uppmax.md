@@ -138,3 +138,8 @@ A new environment can be created:
 ```bash
 conda create -n aligners bwa bowtie hisat star
 ```
+
+Once you've made your installation, it's often a good idea to clean up with:
+```bash
+conda clean --all
+```
