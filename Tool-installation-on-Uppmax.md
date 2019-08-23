@@ -47,6 +47,13 @@ You should now have access to the conda package. Check using:
 conda --help
 ```
 
+Next setup where to look for software:
+```bash
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+```
+
 Finally clean up installation by doing:
 ```bash
 conda clean --all
@@ -87,6 +94,13 @@ Next, `source` the conda environment to make `conda` available to you:
 source /home/user/sens1234/miniconda3/etc/profile.d/conda.sh
 ```
 
+Next setup where to look for software:
+```bash
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+```
+
 Then install tools and environments as needed, described in a section below. Finally
 clean up all the installation using:
 
@@ -110,3 +124,17 @@ conda --help
 You should now be able to use conda packages and environments as normal.
 
 ### Installing tools with Conda
+
+Follow the instructions at [Bioconda - Installing packages](https://bioconda.github.io/user/install.html#install-packages).
+
+It's often as simple as:
+
+```bash
+conda install bwa
+```
+
+A new environment can be created:
+
+```bash
+conda create -n aligners bwa bowtie hisat star
+```
