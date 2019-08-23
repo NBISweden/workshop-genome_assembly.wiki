@@ -56,7 +56,7 @@ This runs a slurm task for SampleX only since `-a 0` selects the file at positio
 
 Once you're happy your code runs smoothly for one sample (or test data), you can submit the rest of the files.
 
-```
+```bash
 sbatch -A snic2019ABC -n 2 -t 02:00:00 -a 1-2 run_fastqc.sh
 # -a is changed to 1-2 since there are only the files in indices 1-2 to left to run, i.e. SampleY and SampleZ
 # -a can take ranges and/or comma separated values, e.g. it can look something like -a 0-4,9-11,13,15
