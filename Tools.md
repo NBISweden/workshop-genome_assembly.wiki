@@ -1,5 +1,10 @@
 # Scripts and Code snippets for tools used in Genome Assembly.
 
+## Uppmax specific information
+
+* [[Writing slurm scripts]]: How to include the code snippets below as slurm scripts.
+* [[Tool installation on Uppmax]]: How to install tools for yourself on Uppmax.
+
 ## Basecalling and Format conversion:
 
 * [[Flappie]]: ONT Fast5 base-calling and Fastq conversion ( > R9.X ).
