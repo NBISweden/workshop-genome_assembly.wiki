@@ -127,7 +127,9 @@ You should now be able to use conda packages and environments as normal.
 
 Follow the instructions at [Bioconda - Installing packages](https://bioconda.github.io/user/install.html#install-packages).
 
-It's often as simple as:
+Note: Installing tools for use on Bianca, must be performed on the Transit server.
+
+Installation is often as simple as:
 
 ```bash
 conda install bwa
