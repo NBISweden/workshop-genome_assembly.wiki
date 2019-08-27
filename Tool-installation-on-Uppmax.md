@@ -135,7 +135,7 @@ Installation is often as simple as:
 conda install bwa
 ```
 
-A new environment can be created:
+A new environment with multiple tools can be created like so:
 
 ```bash
 conda create -n aligners bwa bowtie hisat star
