@@ -65,6 +65,7 @@
 * [[Quiver]]: PacBio RSII
 * [[Medaka]]: ONT base level
 * [[Nanopolish]]: ONT signal level
+* [[ntEdit]]: Scalable polishing, Illumina.
 
 ## Assembly QC:
 
