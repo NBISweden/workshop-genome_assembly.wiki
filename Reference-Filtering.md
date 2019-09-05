@@ -4,9 +4,9 @@ Notes:
 * Virus is the genome of interest, Human is the contaminating sequence.
 
 Slurm job index command:
-```
+```bash
 (
-FILES=($DATA_DIR/*_paired_R1.fastq.gz)
+FILES=( $DATA_DIR/*_paired_R1.fastq.gz )
 echo "Index = 0-$((${#FILES[@]}-1))"
 for INDEX in "${!FILES[@]}"; do
   printf "%s\t%s\n" "$INDEX" "${FILES[$INDEX]}"
@@ -15,9 +15,11 @@ done
 ```
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools bwa samtools
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
