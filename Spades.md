@@ -39,7 +39,7 @@ cat > $CONFIG <<-EOF
         $R2LIST
       ]
     }
-]
+  ]
 EOF
 
 spades.py -k 21,33,55,77,99,127 --careful --dataset "$CONFIG" -o "${PREFIX}-spades_assembly"
