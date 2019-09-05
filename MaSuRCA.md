@@ -9,7 +9,7 @@ Write config (Illumina PE data):
 #!/usr/bin/env bash
 
 DATA_DIR=/path/to/reads
-FILES=( $DATA_DIR/*_R1.fastq.gz )
+FILES=( "$DATA_DIR"/*_R1.fastq.gz )
 
 PREFIX=$(basename "$DATA_DIR")
 mkdir -p "${PREFIX}-masurca_assembly"
@@ -56,7 +56,7 @@ CPUS="${SLURM_NPROCS:-16}"
 JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/reads
-FILES=( $DATA_DIR/*_R1.fastq.gz )
+FILES=( "$DATA_DIR"/*_R1.fastq.gz )
 
 apply_masurca () {
 	READ1="$1" 			# The first read pair is the first parameter to this function
