@@ -28,8 +28,8 @@ JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/reads
 FILES=( $DATA_DIR/*.fastq.gz )
-SIZE_FLOOR=10000
+MIN_LENGTH=10000
 
 FASTQ=${FILES[$JOB]}
-printf "%s: %d\n" "$FASTQ" "$(zcat "$FASTQ" | seqtk seq -L "$SIZE_FLOOR" - | awk 'FNR % 4 == 2' | tr -dc "ACGTNacgtn" | wc -m)"
+printf "%s: %d\n" "$FASTQ" "$(zcat "$FASTQ" | seqtk seq -L "$MIN_LENGTH" - | awk 'FNR % 4 == 2' | tr -dc "ACGTNacgtn" | wc -m)"
 ```
