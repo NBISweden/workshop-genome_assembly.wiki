@@ -6,9 +6,11 @@ Notes:
 * Estimates only core genome size - i.e. repetitive content is often not included in the size estimate.
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -36,9 +38,11 @@ Notes:
 * Often needs a scale change
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -65,9 +69,11 @@ Notes:
 * Useful for comparing sequence content.
 
 Command: R1 vs R2
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -93,9 +99,11 @@ apply_katcompreads "$FASTQ" "${FASTQ/_R1./_R2.}"
 ```
 
 Command: LIB_A_R{1,2} vs LIB_B_R{1,2}
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -145,9 +153,11 @@ Notes:
 * Shorter execution time and can handle high coverage and wider intervals than making BAM files.
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT R_packages
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -199,9 +209,11 @@ Notes:
 *
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -232,9 +244,11 @@ Notes:
 *
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools KAT
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
