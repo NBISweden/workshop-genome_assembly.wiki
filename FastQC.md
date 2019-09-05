@@ -12,5 +12,5 @@ DATA_DIR=/path/to/reads
 FILES=( $DATA_DIR/*_R1.fastq.gz )
 
 FASTQ=${FILES[$JOB]}
-fastqc -t "$CPUS" "$FASTQ" "{$FASTQ/_R1./_R2.}"
+fastqc -t "$CPUS" "$FASTQ" "${FASTQ/_R1./_R2.}"
 ```
