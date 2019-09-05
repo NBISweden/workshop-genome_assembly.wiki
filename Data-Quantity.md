@@ -2,7 +2,7 @@ Notes:
 * Gzip flags an error when the file is incomplete (i.e. EOF not found)
 
 Command (Illumina Paired End):
-```
+```bash
 #!/usr/bin/env bash
 CPUS="${SLURM_NPROCS:-1}"
 JOB=$SLURM_ARRAY_TASK_ID
@@ -16,7 +16,7 @@ printf "%s: %d\n" "{$FASTQ/_R1./_R2.}" "$(zcat "${FASTQ/_R1./_R2.}" | awk 'FNR %
 ```
 
 Command (General):
-```
+```bash
 #!/usr/bin/env bash
 
 set -ueo pipefail
