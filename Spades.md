@@ -13,7 +13,7 @@ Command:
 module load bioinfo-tools spades
 
 CPUS="${SLURM_NPROCS:-20}"
-JOB=$SLURM_ARRAY_TASK_ID
+#JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/reads
 R1READS=( $DATA_DIR/*_R1.fastq.gz )
