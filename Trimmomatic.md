@@ -1,0 +1,30 @@
+## Trimmomatic: A general purpose trimming tool.
+Notes:
+* On UPPMAX, relevant files (jar file, and adapter sequence files) are found in `$TRIMMOMATIC_HOME`
+* Check you're using the correct adapter file if you're trimming for adapters.
+
+Command:
+```
+#!/usr/bin/env bash
+
+module load bioinfo-tools trimmomatic/0.36
+
+CPUS="${SLURM_NPROCS:-8}"
+JOB=$SLURM_ARRAY_TASK_ID
+
+DATA_DIR=/path/to/reads
+FILES=( $DATA_DIR/*_R1.fastq.gz )
+
+apply_trimmomatic () {
+	READ1="$1"      # Read 1 of the read pair to be screened
+	READ2="$2"      # Read 2 of the read pair to be screened
+	PREFIX=$(basename "${READ1%_R1*}")
+	java -jar $TRIMMOMATIC_HOME/trimmomatic-0.36.jar PE "$READ1" "$READ2" \
+	"${PREFIX}_clean_paired_1.fastq.gz" "${PREFIX}_clean_unparied_1.fastq.gz" \
+	"${PREFIX}_clean_paired_2.fastq.gz" "${PREFIX}_clean_unparied_2.fastq.gz" \
+	ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE-2.fa:2:30:10
+}
+
+FASTQ="${FILES[$JOB]}"
+apply_trimmomatic "$FASTQ" "${FASTQ/_R1./_R2.}"
+```
