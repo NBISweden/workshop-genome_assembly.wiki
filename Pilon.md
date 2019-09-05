@@ -11,17 +11,19 @@ See below for code snippets to align Illumina Paired-end data or 10X genomics da
 Polishing Command:
 ```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools Pilon
+
 CPUS="${SLURM_NPROCS:-4}"
 JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/bams
-FILES=( $DATA_DIR/*_bwa_alignment.bam )
+FILES=( "$DATA_DIR"/*_bwa_alignment.bam )
 
 apply_pilon () {
 	BAM=$1
-	PREFIX=$( basename ${BAM%_bwa_alignment.bam} )
-	FASTA=${BAM%_bwa_alignment.bam}.fasta
+	PREFIX=$( basename "${BAM%_bwa_alignment.bam}" )
+	FASTA="${BAM%_bwa_alignment.bam}.fasta"
 	java -jar "$PILON_HOME/pilon.jar" --threads "$CPUS" --genome "$FASTA" --frags "$BAM" --outdir "${PREFIX}-polished_spades_assembly" --output "${PREFIX}-polished_spades_assembly" --tracks --changes --vcf
 }
 
@@ -123,13 +125,15 @@ Here is an `awk` script that will take the information in the Pilon Changes file
 
 ```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools bwa samtools
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/sequences
 FASTA_DIR=/path/to/assemblies
-FILES=( $FASTA_DIR/*-spades_assembly/scaffolds.fasta )
+FILES=( "$FASTA_DIR"/*-spades_assembly/scaffolds.fasta )
 
 align_reads () {
 	ASSEMBLY="$1" 					# The assembly is the first parameter to this function
