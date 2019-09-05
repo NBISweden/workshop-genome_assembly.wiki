@@ -21,7 +21,7 @@ DATA_DIR=/path/to/reads
 FILES=( $DATA_DIR/*_R1.fastq.gz )
 
 FASTQ=${FILES[$JOB]}
-fastqc -t "$CPUS" "$FASTQ" "{$FASTQ/_R1./_R2.}"
+fastqc -t "$CPUS" "$FASTQ" "${FASTQ/_R1./_R2.}"
 ```
 
 They are often written with the intention of creating one task per set of files to be analysed. For example, say you want to use `fastqc` on each pair of fastq files you have in your `rawdata` directory. 
