@@ -54,6 +54,12 @@ sbatch -A snic2019ABC -n 2 -t 02:00:00 -a 0 run_fastqc.sh
 
 This runs a slurm task for SampleX only since `-a 0` selects the file at position 0 in the array `$FILES` (Specifically this line of code `FASTQ=${FILES[$JOB]}`.
 
+This snippet when run on the command line will show you the array index of the files you're submitting:
+```bash
+FILES=( $DATA_DIR/*_R1.fastq.gz )
+paste <( printf "Index: %d\n" ${!FILES[@]} ) <( printf "%s\n" ${FILES[@]} )
+```
+
 Once you're happy your code runs smoothly for one sample (or test data), you can submit the rest of the files.
 
 ```bash
