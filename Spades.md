@@ -16,8 +16,8 @@ CPUS="${SLURM_NPROCS:-20}"
 #JOB=$SLURM_ARRAY_TASK_ID
 
 DATA_DIR=/path/to/reads
-R1READS=( $DATA_DIR/*_R1.fastq.gz )
-R2READS=( $DATA_DIR/*_R2.fastq.gz )
+R1READS=( "$DATA_DIR"/*_R1.fastq.gz )
+R2READS=( "$DATA_DIR"/*_R2.fastq.gz )
 
 # Assumes the base name of the data directory is suitable for a prefix (e.g. a sample name)
 PREFIX=$( basename "$DATA_DIR" )
