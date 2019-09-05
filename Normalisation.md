@@ -4,9 +4,11 @@ Notes:
 * Normalisation reduces k-mers of high coverage. Default threshold is 100x k-mer coverage.
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools bbmap
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
