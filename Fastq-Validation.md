@@ -3,8 +3,9 @@ Notes:
 * https://github.com/alastair-droop/fqtools
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 PATH="$PATH:/path/to/fqtools"
 JOB=$SLURM_ARRAY_TASK_ID
 
