@@ -1,7 +1,7 @@
 ## Trimmomatic: A general purpose trimming tool.
 Notes:
-* On UPPMAX, relevant files (jar file, and adapter sequence files) are found in `$TRIMMOMATIC_HOME`
-* Check you're using the correct adapter file if you're trimming for adapters.
+* On UPPMAX, Trimmomatic files are found in `$TRIMMOMATIC_HOME`
+* Check you're using the correct adapter file if you're trimming for adapters (`ls $TRIMMOMATIC_HOME/adapters`).
 
 Command:
 ```
