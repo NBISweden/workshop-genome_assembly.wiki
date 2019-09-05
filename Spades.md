@@ -21,13 +21,12 @@ R2READS=( $DATA_DIR/*_R2.fastq.gz )
 
 # Assumes the base name of the data directory is suitable for a prefix (e.g. a sample name)
 PREFIX=$( basename $DATA_DIR )
+CONFIG=my_dataset.yaml
 
 printf -v R1LIST '"%s",\n' "${R1READS[@]}"
 printf -v R2LIST '"%s",\n' "${R2READS[@]}"
 R1LIST=${R1LIST%,*}
 R2LIST=${R2LIST%,*}
-
-CONFIG=my_dataset.yaml
 cat > $CONFIG <<-EOF
   [
     {
