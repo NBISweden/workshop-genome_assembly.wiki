@@ -4,7 +4,7 @@ Notes:
 * Dependencies: BWA
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
 PATH="$PATH:/path/to/fastqscreen"
 JOB=$SLURM_ARRAY_TASK_ID
