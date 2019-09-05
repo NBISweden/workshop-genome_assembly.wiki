@@ -4,6 +4,7 @@ Notes:
 Command (Illumina Paired End):
 ```bash
 #!/usr/bin/env bash
+
 CPUS="${SLURM_NPROCS:-1}"
 JOB=$SLURM_ARRAY_TASK_ID
 
