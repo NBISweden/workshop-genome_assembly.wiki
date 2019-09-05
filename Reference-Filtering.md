@@ -6,7 +6,7 @@ Notes:
 Slurm job index command:
 ```bash
 (
-FILES=( $DATA_DIR/*_paired_R1.fastq.gz )
+FILES=( $DATA_DIR/*_R1.fastq.gz )
 echo "Index = 0-$((${#FILES[@]}-1))"
 for INDEX in "${!FILES[@]}"; do
   printf "%s\t%s\n" "$INDEX" "${FILES[$INDEX]}"
@@ -25,9 +25,9 @@ JOB=$SLURM_ARRAY_TASK_ID
 
 REFERENCE_DIR=/path/to/references
 VIRUS_REFERENCE="${REFERENCE_DIR}/Virus/Virus.fasta.gz"
-HUMAN_REFERENCE="${REFERENCE_DIR}/GRCh38/GCA_000001405.15_GRCh38_genomic.fna.gz"
+HUMAN_REFERENCE="${REFERENCE_DIR}/Human/Human.fasta.gz"
 DATA_DIR=/path/to/reads
-FILES=( $DATA_DIR/*_paired_R1.fastq.gz )
+FILES=( $DATA_DIR/*_R1.fastq.gz )
 
 apply_human_filter () {
 	READ1="$1"        # Read 1 of the read pair to be screened
