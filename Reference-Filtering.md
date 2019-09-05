@@ -6,7 +6,7 @@ Notes:
 Slurm job index command:
 ```bash
 FILES=( $DATA_DIR/*_R1.fastq.gz )
-paste <(printf "Index: %d\n" ${!FILES[@]} ) <(printf "%s\n" ${FILES[@]})
+paste <( printf "Index: %d\n" ${!FILES[@]} ) <( printf "%s\n" ${FILES[@]} )
 ```
 
 Command:
