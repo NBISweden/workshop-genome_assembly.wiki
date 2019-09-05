@@ -5,9 +5,11 @@ Notes:
 * Dependencies: Kraken, Krona
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools Kraken2 Krona
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -36,9 +38,11 @@ Notes:
 * Dependencies: Kraken, Krona
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools Kraken2 Krona
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -69,9 +73,11 @@ Notes:
 * Dependencies: Kraken, Krona
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools Kraken Krona
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
@@ -102,9 +108,11 @@ Notes:
 * Dependencies: Kraken, Krona
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools Kraken Krona
+
 CPUS="${SLURM_NPROCS:-8}"
 JOB=$SLURM_ARRAY_TASK_ID
 
