@@ -5,7 +5,7 @@ Notes:
 * The tool `bbmerge` in the module `bbmap` can be used to discover adapters. See the workshop exercises for more details.
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
 
 module load bioinfo-tools trimmomatic/0.36
@@ -35,6 +35,6 @@ apply_trimmomatic "$FASTQ" "${FASTQ/_R1./_R2.}"
 It can be good habit to check your adapter sequence will be found in your sequence. Here we're assuming both
 adapters contain the sequence `AGATCGGAAGAGC` (TruSeq3)
 
-```
+```bash
 paste <( zcat $READ1 ) <( zcat $READ2 ) | grep -A2 -B1 --colour=always "AGATCGGAAGAGC" | less -SR
 ```
