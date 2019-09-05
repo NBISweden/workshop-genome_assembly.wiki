@@ -5,13 +5,8 @@ Notes:
 
 Slurm job index command:
 ```bash
-(
 FILES=( $DATA_DIR/*_R1.fastq.gz )
-echo "Index = 0-$((${#FILES[@]}-1))"
-for INDEX in "${!FILES[@]}"; do
-  printf "%s\t%s\n" "$INDEX" "${FILES[$INDEX]}"
-done
-) | less -SR
+paste <(printf "Index: %d\n" ${!FILES[@]} ) <(printf "%s\n" ${FILES[@]})
 ```
 
 Command:
