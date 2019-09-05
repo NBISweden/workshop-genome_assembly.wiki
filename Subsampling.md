@@ -4,9 +4,11 @@ Notes:
 * Illumina Paired data only.
 
 Command:
-```
+```bash
 #!/usr/bin/env bash
+
 module load bioinfo-tools seqtk
+
 CPUS="${SLURM_NPROCS:-2}"
 JOB=$SLURM_ARRAY_TASK_ID
 
