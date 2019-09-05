@@ -17,7 +17,7 @@ FILES=( $DATA_DIR/*_R1.fastq.gz )
 
 FASTQ=${FILES[$JOB]}
 READ1=$( basename "$FASTQ" )
-READ2="{$READ1/_R1./_R2.}"
+READ2="${READ1/_R1./_R2.}"
 FRACTION=0.1
 SEED=100
 seqtk sample -s"$SEED" "$READ1" "$FRACTION" | gzip -c > "${READ1/_R1./_R1.subsampled.}" &
