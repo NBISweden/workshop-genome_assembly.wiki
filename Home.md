@@ -8,6 +8,8 @@
 
 ## Working with de novo assembly projects
 
+[Reproducible Research](https://nbis-reproducible-research.readthedocs.io/en/latest/): Practical information on how to make your analyses reproducible. Contains a good directory structure to keep your work organised.
+
 [[File Formats]]: Information on common file formats used in de novo assembly.
 
 ## Databases
