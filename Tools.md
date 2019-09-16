@@ -41,8 +41,9 @@
 * [[Miniasm]]: ONT, PacBio
 * [[HGAP4]]: PacBio
 * [[Falcon-integrate + Falcon-Unzip]]: PacBio diploid aware assembler
-* [[wtdbg2]]: ONT, PacBio
+* [[wtdbg2]]: ONT, PacBio - (also known as Redbean)
 * [[Marvel]]: ONT, PacBio - Assembler for highly repetitive genomes
+* [[Shasta]]: ONT, PacBio 
 * [[Supernova]]: 10X Genomics diploid aware assembler
 
 ## Scaffolding, Gap-Filling, and Assembly reconciliation
