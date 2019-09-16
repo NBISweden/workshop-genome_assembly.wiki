@@ -19,6 +19,10 @@ FILES=( $DATA_DIR/*_R1.fastq.gz )
 apply_trimmomatic () {
 	READ1="$1"      # Read 1 of the read pair to be screened
 	READ2="$2"      # Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		echo "R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	PREFIX=$(basename "${READ1%_R1*}")
 	java -jar $TRIMMOMATIC_HOME/trimmomatic-0.36.jar PE -threads "$CPUS" "$READ1" "$READ2" \
 	"${PREFIX}_clean_paired_1.fastq.gz" "${PREFIX}_clean_unparied_1.fastq.gz" \
