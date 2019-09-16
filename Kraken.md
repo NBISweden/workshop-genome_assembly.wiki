@@ -91,6 +91,10 @@ rsync -a ${KRAKEN_DB:-/sw/data/uppnex/Kraken/latest}/* $KRAKENDATABASE
 apply_krakenrp () {
 	READ1="$1"	# Read 1 of the read pair to be screened
 	READ2="$2"	# Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		>&2 echo "READ1 and READ2 are the same file. R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	echo "Running Kraken: $READ1 $READ2"
 	PREFIX=$(basename "${READ1%_R1*}")
 	kraken --threads "$CPUS" --db "$KRAKENDATABASE" --fastq-input --gzip-compressed --paired "$READ1" "$READ2" > "${PREFIX}-kraken_classification.tsv"
