@@ -20,6 +20,10 @@ FILES=( $DATA_DIR/*_R1.fastq.gz )
 apply_kathist () {
 	READ1="$1"      # Read 1 of the read pair to be screened
 	READ2="$2"      # Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		>&2 echo "READ1 and READ2 are the same file. R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	PREFIX=$(basename "${READ1%_R1*}")
 	TMP_FASTQ=$(mktemp -u --suffix ".fastq")
 	mkfifo "${TMP_FASTQ}" && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &
@@ -52,6 +56,10 @@ FILES=( $DATA_DIR/*_R1.fastq.gz )
 apply_katgcp () {
 	READ1="$1"	# Read 1 of the read pair to be screened
 	READ2="$2"	# Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		>&2 echo "READ1 and READ2 are the same file. R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	PREFIX=$(basename "${READ1%_R1*}")
 	TMP_FASTQ=$(mktemp -u --suffix ".fastq")
 	mkfifo "${TMP_FASTQ}" && zcat "$READ1" "$READ2" > "${TMP_FASTQ}" &
@@ -83,6 +91,10 @@ FILES=( $DATA_DIR/*_R1.fastq.gz )
 apply_katcompreads () {
 	READ1="$1"	# Read 1 of the read pair to be screened
 	READ2="$2"	# Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		>&2 echo "READ1 and READ2 are the same file. R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	PREFIX=$(basename "${READ1%_R1*}")
 	TMP_FASTQ1=$(mktemp -u --suffix "_R1.fastq")
 	TMP_FASTQ2=$(mktemp -u --suffix "_R2.fastq")
@@ -169,6 +181,10 @@ TOOLS=/path/to/r_script
 apply_katsect () {
 	READ1="$1"		# Read 1 of the read pair to be screened
 	READ2="$2"		# Read 2 of the read pair to be screened
+	if [ "$READ1" == "$READ2" ]; then
+		>&2 echo "READ1 and READ2 are the same file. R2 Pattern replacement failed. Please check string substitution pattern lower down"
+		exit 2
+	fi
 	REFERENCE="$3"	# Reference to be screened against
 	# REFERENCE=${REFERENCE_DIR}/reference/Reference.fasta
 	PREFIX="$(basename "${READ1%_R1*}")-kat_$(basename "$REFERENCE" .fastq.gz )"
