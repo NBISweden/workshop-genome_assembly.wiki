@@ -14,7 +14,7 @@ this tool is that installation is reduced to a single command, and it takes care
 Conda is available on both Rackham and Bianca.
 ```
 module load conda/latest
-export CONDA_PATH_ENVS=/proj/snic-2019XXX/
+export CONDA_ENVS_PATH=/proj/snic-2019XXX/
 ```
 
 Uppmax clusters have a hard limit on inode creation and conda will often be the culprit to why you cannot write to disk anymore if you have space left. Every so often, use:
