@@ -5,6 +5,10 @@
 * [[Writing slurm scripts]]: How to include the code snippets below as slurm scripts.
 * [[Tool installation on Uppmax]]: How to install tools for yourself on Uppmax.
 
+## General Scripting
+
+* [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible): A collection of pure bash alternatives to external processes.
+
 ## Basecalling and Format conversion:
 
 * [[Flappie]]: ONT Fast5 base-calling and Fastq conversion ( > R9.X ).
