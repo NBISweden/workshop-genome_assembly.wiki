@@ -1,4 +1,6 @@
 ## Fastp: A general purpose trimming tool.
+Website: [https://github.com/OpenGene/fastp](https://github.com/OpenGene/fastp)
+
 Notes:
 * Adapters are auto-detected (although can be specified)
 * Quality filtering is enabled by default
