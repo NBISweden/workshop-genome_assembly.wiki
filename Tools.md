@@ -30,6 +30,7 @@
 ## Filtering:
 
 * [[Trimmomatic]]: Adapter trimming 
+* [[Fastp]]: Adapter Trimming, Quality trimming, Nova/NextSeq poly-G removal, merging, ...
 * [[Subsampling]]: Data reduction
 * [[Normalisation]]: Data reduction
 * [[Reference Filtering]]: Contaminant removal
