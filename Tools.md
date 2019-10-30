@@ -18,6 +18,7 @@
 
 ## Read QC:
 
+* [[Preseq]]: Data quantification
 * [[Fastq Validation]]: Format validation
 * [[pbvalidate]]: PacBio data validation
 * [[Data Quantity]]: Data quantity assessment
