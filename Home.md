@@ -8,6 +8,8 @@
 
 ## Working with de novo assembly projects
 
+[Data Carpentries: Introduction to the Command Line for Genomics](https://datacarpentry.org/shell-genomics/): A more life science based introduction to command line.
+
 [Reproducible Research](https://nbis-reproducible-research.readthedocs.io/en/latest/): Practical information on how to make your analyses reproducible. Contains a useful directory structure to keep your work organised ([Project Template](https://github.com/NBISweden/project_template)).
 
 [[File Formats]]: Information on common file formats used in de novo assembly.
