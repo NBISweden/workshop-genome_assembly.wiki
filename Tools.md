@@ -87,3 +87,4 @@
 * [[Blast]]: Assembly contamination metrics
 * [[Blobtools]]: Assembly contamination metrics
 * [[Kraken]]: Assembly contamination metrics
+* [[MashMap]]: Assembly build comparison
