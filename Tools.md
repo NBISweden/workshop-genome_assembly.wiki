@@ -63,6 +63,7 @@
 * [[Metassembler]]: Assembly reconciliation
 * [[GAM-NGS]]: Assembly reconciliation
 * [[NucMerge]]: Assembly reconciliation
+* [[QuickMerge]]: Assembly reconciliation
 
 ## Consensus, and Polishing:
 
