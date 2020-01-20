@@ -18,7 +18,6 @@
 
 ## Read QC:
 
-* [[Preseq]]: Data quantification
 * [[Fastq Validation]]: Format validation
 * [[pbvalidate]]: PacBio data validation
 * [[Data Quantity]]: Data quantity assessment
@@ -77,6 +76,7 @@
 
 ## Assembly QC:
 
+* [[Preseq]]: Data quantification
 * [[Quast]]: Assembly sequence metrics
 * [[Kmer Analysis Toolkit]]: Assembly completeness metrics, Illumina
 * [[FRCBam]]: Assembly accuracy metrics, Illumina
