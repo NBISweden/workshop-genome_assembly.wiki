@@ -73,6 +73,7 @@
 * [[Medaka]]: ONT base level
 * [[Nanopolish]]: ONT signal level
 * [[ntEdit]]: Scalable polishing, Illumina.
+* [Indel correction pipeline](https://github.com/EichlerLab/indel_correction_pipeline): Fix indels remaining after polishing.
 
 ## Assembly QC:
 
